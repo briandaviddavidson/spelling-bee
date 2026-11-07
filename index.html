@@ -2,95 +2,157 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Spelled to Victory</title>
   <meta name="claude:viewport-fit-sides" content="cover" />
   <meta name="description" content="A century of Scripps National Spelling Bee champions and the words that won it, told through data." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./src/style.css" />
 </head>
 <body>
-  <header class="hero">
-    <p class="kicker">A data story · 1925–<span data-f="latest"></span></p>
-    <h1>Spelled to <span class="hl">Victory</span></h1>
-    <p class="dek" id="dek"></p>
-    <dl class="stats" id="stats"></dl>
+  <header class="stage">
+    <div class="stage-inner">
+      <p class="kicker">A data story · <span data-f="first"></span>–<span data-f="latest"></span></p>
+      <h1>Spelled to Victory</h1>
+      <div class="tiles" id="tiles" aria-hidden="true"></div>
+      <p class="tile-caption" id="tile-caption"></p>
+      <p class="dek" id="dek"></p>
+      <dl class="stats" id="stats"></dl>
+    </div>
   </header>
 
   <main>
-    <section class="chart" id="length">
-      <h2 data-title></h2><p class="caption" data-caption></p>
+    <section class="story" id="wall">
+      <div class="head">
+        <div class="placard" data-placard></div>
+        <div class="titles"><h2 data-title></h2><p class="caption" data-caption></p></div>
+      </div>
+      <div class="wall" id="wall-words" role="list"></div>
+      <p class="source" data-source></p>
+    </section>
+
+    <section class="story" id="rarity">
+      <div class="head">
+        <div class="placard" data-placard></div>
+        <div class="titles"><h2 data-title></h2><p class="caption" data-caption></p></div>
+      </div>
       <div class="plot" role="img"></div>
       <details class="table"><summary>Show the data</summary><div></div></details>
       <p class="source" data-source></p>
     </section>
 
-    <section class="chart" id="rarity">
-      <h2 data-title></h2><p class="caption" data-caption></p>
-      <div class="plot" role="img"></div>
-      <details class="table"><summary>Show the data</summary><div></div></details>
-      <p class="source" data-source></p>
-    </section>
-
-    <section class="chart" id="ages">
-      <h2 data-title></h2><p class="caption" data-caption></p>
-      <div class="plot" role="img"></div>
-      <details class="table"><summary>Show the data</summary><div></div></details>
-      <p class="source" data-source></p>
-    </section>
-
-    <section class="chart" id="region">
-      <h2 data-title></h2><p class="caption" data-caption></p>
+    <section class="story" id="letters">
+      <div class="head">
+        <div class="placard" data-placard></div>
+        <div class="titles"><h2 data-title></h2><p class="caption" data-caption></p></div>
+      </div>
       <div class="legend" aria-hidden="true"></div>
       <div class="plot" role="img"></div>
       <details class="table"><summary>Show the data</summary><div></div></details>
       <p class="source" data-source></p>
     </section>
 
-    <section class="chart" id="map">
-      <h2 data-title></h2><p class="caption" data-caption></p>
+    <section class="story" id="field">
+      <div class="head">
+        <div class="placard" data-placard></div>
+        <div class="titles"><h2 data-title></h2><p class="caption" data-caption></p></div>
+      </div>
+      <div class="plot" role="img"></div>
+      <details class="table"><summary>Show the data</summary><div></div></details>
+      <p class="source" data-source></p>
+    </section>
+
+    <section class="story" id="prize">
+      <div class="head">
+        <div class="placard" data-placard></div>
+        <div class="titles"><h2 data-title></h2><p class="caption" data-caption></p></div>
+      </div>
+      <div class="legend" aria-hidden="true"></div>
+      <div class="plot" role="img"></div>
+      <details class="table"><summary>Show the data</summary><div></div></details>
+      <p class="source" data-source></p>
+    </section>
+
+    <section class="story" id="map">
+      <div class="head">
+        <div class="placard" data-placard></div>
+        <div class="titles"><h2 data-title></h2><p class="caption" data-caption></p></div>
+      </div>
       <div class="plot map" role="img"></div>
       <p class="note" data-note></p>
       <details class="table"><summary>Show the data</summary><div></div></details>
       <p class="source" data-source></p>
     </section>
 
-    <section class="chart" id="newspapers">
-      <h2 data-title></h2><p class="caption" data-caption></p>
+    <section class="story" id="shift">
+      <div class="head">
+        <div class="placard" data-placard></div>
+        <div class="titles"><h2 data-title></h2><p class="caption" data-caption></p></div>
+      </div>
+      <div class="pair">
+        <figure>
+          <figcaption>Champions’ home region, share by decade</figcaption>
+          <div class="legend" id="shift-legend" aria-hidden="true"></div>
+          <div class="plot" id="shift-region" role="img"></div>
+        </figure>
+        <figure>
+          <figcaption>Champions sponsored by a newspaper, share by decade</figcaption>
+          <div class="plot" id="shift-news" role="img"></div>
+        </figure>
+      </div>
+      <details class="table"><summary>Show the data</summary><div></div></details>
+      <p class="source" data-source></p>
+    </section>
+
+    <section class="story" id="alumni">
+      <div class="head">
+        <div class="placard" data-placard></div>
+        <div class="titles"><h2 data-title></h2><p class="caption" data-caption></p></div>
+      </div>
       <div class="legend" aria-hidden="true"></div>
       <div class="plot" role="img"></div>
       <details class="table"><summary>Show the data</summary><div></div></details>
       <p class="source" data-source></p>
     </section>
 
-    <section class="chart game" id="game">
-      <h2>Can you spell the winner?</h2>
-      <p class="caption">Hear a championship word, type it, and see who won with it. Words are read by your browser's built-in voice, which may not match the Bee's pronouncer.</p>
+    <section class="story game" id="game">
+      <div class="head">
+        <div class="placard"><b>Your turn</b><span>at the microphone</span></div>
+        <div class="titles">
+          <h2>Can you spell the winner?</h2>
+          <p class="caption">Hear a championship word, ask the pronouncer the questions real spellers ask, then spell it. Words are read by your browser’s built-in voice, which won’t always match the Bee’s pronouncer.</p>
+        </div>
+      </div>
       <div class="controls">
-        <label>Decade <select id="g-decade"><option value="all">All years</option></select></label>
+        <label for="g-decade">Words from <select id="g-decade"><option value="all">every year</option></select></label>
+        <label class="sound" for="g-sound"><input type="checkbox" id="g-sound" checked /> Bell sound</label>
         <span class="score" id="g-score" aria-live="polite"></span>
       </div>
       <div class="card">
-        <div class="buttons">
-          <button id="g-say" class="primary" type="button">▶ Hear the word</button>
-          <button id="g-def" type="button">Letter count</button>
-          <button id="g-skip" type="button">New word</button>
+        <p class="card-label">Pronouncer’s card</p>
+        <div class="asks">
+          <button id="g-say" class="primary" type="button">▶ Say the word</button>
+          <button id="g-origin" type="button">Language of origin?</button>
+          <button id="g-year" type="button">What year?</button>
+          <button id="g-count" type="button">How many letters?</button>
         </div>
+        <p id="g-answer" class="answer" aria-live="polite"></p>
         <form id="g-form" autocomplete="off">
           <label class="sr" for="g-input">Your spelling</label>
-          <input id="g-input" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="Your spelling" />
-          <button type="submit" class="primary">Check</button>
+          <input id="g-input" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="Spell it here" />
+          <button type="submit" class="primary">Final answer</button>
         </form>
         <div id="g-result" class="result" aria-live="polite"></div>
+        <button id="g-next" type="button" class="next">Next word →</button>
       </div>
-      <details class="table"><summary>Browse every winning word</summary><div id="g-table"></div></details>
     </section>
   </main>
 
   <footer>
-    <p>Built from the Wikipedia list of champions, cross-checked against the Scripps National Spelling Bee's history site. Word frequencies from <code>wordfreq</code>; etymologies from Etymological Wordnet and Wiktionary where known. Not affiliated with Scripps.</p>
+    <p>Champions and winning words: the Wikipedia list of champions, cross-checked against the Scripps National Spelling Bee’s history site (history.spellingbee.com), which also supplied hometowns, field sizes, prizes, venues and officials. Prize values adjusted with the Consumer Price Index (CPI-U annual averages, via the Federal Reserve Bank of Minneapolis). Word frequency from <code>wordfreq</code>; etymologies from Etymological Wordnet and Wiktionary where known.</p>
+    <p>An independent project. Not affiliated with or endorsed by Scripps or the Scripps National Spelling Bee.</p>
     <p><a href="https://github.com/briandaviddavidson/spelling-bee">Source, data and quality report on GitHub</a></p>
   </footer>
   <script type="module" src="./src/main.js"></script>

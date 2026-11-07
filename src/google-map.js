@@ -36,7 +36,7 @@ export async function renderGoogleMap(box, cities) {
       el.style.cssText = `width:${size}px;height:${size}px;border-radius:50%;background:#eb6834;border:2px solid #fff;opacity:.9`;
       const m = new AdvancedMarkerElement({ map, position: { lat: c.lat, lng: c.lon }, content: el, title: `${c.place}: ${c.count}` });
       m.addListener('click', () => {
-        info.setContent(`<strong>${c.place}</strong><br>${c.count} champion${c.count > 1 ? 's' : ''}: ${c.years.join(', ')}`);
+        info.setContent(`<strong>${c.place}</strong><br>${c.names.map((n, i) => `${n} (${c.years[i]})`).join('<br>')}`);
         info.open({ map, anchor: m });
       });
     }

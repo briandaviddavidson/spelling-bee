@@ -29,8 +29,42 @@ This is the fourth project in a series of AI-built data stories (Time Person of 
 ## Key decisions and trade-offs
 
 - **Snapshots plus a verifying fetch.** The cloud build couldn't reach Wikipedia or spellingbee.com, so vetted TSV snapshots are the source of truth. `fetch-data` re-downloads both sources and reports differences rather than overwriting, because a silent parser change shouldn't be able to alter the published data.
-- **Sponsor location, labeled honestly.** It's the only location available for every champion. The map caption says so, and the quality report gives a counterexample.
+- **Sponsor location, labeled honestly** (version 1). It was the only location available for every champion, so the map caption said so. Version 2 replaced it with real hometowns from the official year pages.
 - **No inferred demographics.** Gender and ethnicity are never inferred from names. The data has no sourced fields for them, so the site doesn't chart them.
 - **Rarity uses modern frequency.** `wordfreq` measures today's English, so "vanished from everyday English" is phrased as a statement about today, not about each word's own era.
 - **SVG map by default, Google Maps when keyed.** The default SVG map works on any static host with no key. Adding a Maps key and Map ID swaps in an interactive Google map with Advanced Markers.
 - **Speech synthesis, not audio files.** The game ships no recordings. The browser reads each word aloud, and the page notes that the browser's voice may differ from the Bee's pronouncer.
+
+## Version 2 (2026-11-06): Bee-adjacent redesign and new charts
+
+**Prompt:** "Let's update this with the Scripps National Spelling Bee branding. Let's also think about using some different charts. What else could you show?"
+
+**Branding.** The official logo and identity weren't used, because an unofficial site styled as the Bee could be mistaken for the Bee itself. Brian agreed, and the design instead borrows from the competition: a navy stage, honey-gold letter tiles spelling the latest winning word, contestant-style placards carrying each section's headline number, and a "pronouncer's card" game with the questions spellers really ask and a synthesized bell.
+
+**New data.** Every one of the 98 official year pages was read for speller count, prize, venue, pronouncers, judges and the champion's hometown. CPI-U annual averages were added for inflation adjustment. Coordinates for small towns and venues came from the Wikipedia API, which the linked Mac could reach.
+
+**New charts.** Word wall, letter fingerprint, field size, real prize value, hometown map, region and newspaper small multiples, and the champions-as-officials timeline. The word-length chart (weak finding) and age histogram (now a single stat) were cut.
+
+| Phase | Time |
+|---|---|
+| Proposal and data-availability check | 5 min |
+| Reading 98 year pages, CPI, coordinates | 25 min |
+| Pipeline, findings, quality report | 20 min |
+| Redesign, charts, render-and-inspect passes | 35 min |
+| Docs | 10 min |
+
+### What went wrong in version 2, and how it was caught
+
+1. **An extraction silently dropped a co-champion.** The first read of the 2015 page returned only Gokul Venkatachalam. A row-count check (111 champions, 98 Bees) caught the gap, and a targeted re-read of the page added Vanya Shivashankar. The transform now fails loudly if any champion has no year-page row.
+2. **The rate limit.** Fetching a dozen year pages at once triggered the site's rate limit on 2008. That page was retried on its own.
+3. **The city ranking still used sponsor cities.** After the switch to hometowns, the top city was still Denver (a newspaper town) because one `groupBy` still read the sponsor field. The top-cities list (Akron, Des Moines) gave it away; Dallas is the real leader by hometown.
+4. **A hand-typed claim.** The map caption said "every Bee but one was held in or next to Washington" before it was computed. It's now derived from the venue table (the one exception is 2021, in Orlando).
+5. **A pronoun inferred from a name.** A note about the 1966 champion's unmappable hometown used "he". It was rewritten without a pronoun, since the data has no sourced gender field.
+6. **Rendering bugs found by looking.** The alumni timeline was blank because a `cell` mark needs a band scale. Several labels used per-datum text anchors, which Plot doesn't support, and rendered at `NaN`. A phone placard wrapped "35" onto two lines. All were caught in screenshots at desktop and phone widths, in light and dark.
+7. **An idea that didn't fit the data.** The idea of mapping every speller's hometown didn't work: the year pages list the full field by name only. An arc map from hometowns to venues was considered and dropped, because every venue but one is in the Washington area, so the arcs would all converge on one point.
+
+### Decisions in version 2
+
+- **Real dollars use the latest final CPI year.** The current year's index is an estimate, so it isn't used as the base.
+- **The letter baseline is vocabulary, not running text.** Each of the 50,000 most common words counts once, so "the" and "and" don't dominate. Rare letters (fewer than 10 uses) are drawn faded and never called out.
+- **"Champions as officials" is a strict name match**, counting only service after the winning year.
