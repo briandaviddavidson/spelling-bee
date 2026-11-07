@@ -68,3 +68,12 @@ This is the fourth project in a series of AI-built data stories (Time Person of 
 - **Real dollars use the latest final CPI year.** The current year's index is an estimate, so it isn't used as the base.
 - **The letter baseline is vocabulary, not running text.** Each of the 50,000 most common words counts once, so "the" and "and" don't dominate. Rare letters (fewer than 10 uses) are drawn faded and never called out.
 - **"Champions as officials" is a strict name match**, counting only service after the winning year.
+
+## Version 2.1 (2026-11-06): pronouncer's card
+
+**Prompt:** "Can you add a 'use it in a sentence' button... is there a way to use a voice that can better pronounce the word?"
+
+- **Sentences and definitions.** Each of the 108 words has a short definition and an original example sentence (data/raw/word_notes.tsv). Meanings came from Open English WordNet for 70 words; the other 38 are too rare for WordNet, so their meanings were checked on Merriam-Webster or Wiktionary and paraphrased, never copied. Copying dictionary or Bee example sentences was ruled out on copyright grounds. On screen, the word is blanked out of the sentence and definition (including plurals and accented forms) so the text doesn't give away the spelling; the full sentence shows after the answer.
+- **Voice.** The robotic sound came from the browser's default voice and a slow rate (0.72). The game now ranks every voice the device offers, prefers cloud "Natural"/"Neural", Google and Apple Enhanced/Premium voices, drops the macOS novelty voices, speaks at 0.85, and adds a Voice menu that remembers the choice on that device.
+- **What wasn't possible.** Human pronunciation recordings from Wikimedia Commons, and cloud text-to-speech, were both out of reach from this environment's network. A build-time text-to-speech step is the upgrade path; it needs Brian's API key.
+- **Caught in testing.** The first blanking rule would have left "sycophants" visible in its sentence; matching the word plus trailing letters fixed plurals.

@@ -10,6 +10,7 @@ A data story about a century of Scripps National Spelling Bee champions and the 
 - **The prize lost most of its value for 60 years.** The 1926 prize was worth about $18,000 in today's money; by 1986 the winner's $1,000 was worth under $3,000.
 - **Texas leads all states** for champions' hometowns.
 - **The Bee moved south, and the newspapers left.** Newspapers sponsored every champion through 1997 and none since 2017.
+- **Spell the winner.** The game reads each word aloud and answers the questions spellers ask: definition, use it in a sentence, language of origin, year and letter count. It picks the most natural English voice on your device, and you can switch voices.
 - **The Bee is run by its champions.** Eight former winners have come back as judges or pronouncers, including 1980 champion Jacques Bailly, a pronouncer since 1991.
 
 Every caption is rendered from `data/findings.json`; none is typed by hand.
@@ -37,14 +38,14 @@ npm run data         # transform → enrich → quality report → findings
 `fetch-data` is cached and idempotent; add `--force` to re-download. It detects the latest Bee year automatically and reports differences in words, speller counts and prizes, but it does **not** overwrite the vetted snapshots in `data/raw/*.tsv`.
 
 After a new Bee:
-1. Add the winner to `wikipedia_list.tsv`.
+1. Add the winner to `wikipedia_list.tsv`, and a definition and sentence for the word to `word_notes.tsv`.
 2. Add a row for that year to `official_years.tsv` (spellers, prize, venue, hometown, officials).
 3. Add the year's CPI to `cpi_u_annual.tsv`.
 4. Run `npm run build`. The transform fails loudly if a champion has no year-page row.
 
 | Step | Output |
 |---|---|
-| `transform` | `data/processed/champions.json`, `words.json`, `years.json`, `bees.json`, `alumni.json` |
+| `transform` | adds the game's definitions and sentences from `data/raw/word_notes.tsv`; writes `data/processed/champions.json`, `words.json`, `years.json`, `bees.json`, `alumni.json` |
 | `enrich` | adds word frequency and language of origin; writes `letters.json` (cached in `data/cache/`) |
 | `report` | `data/quality-report.md` |
 | `findings` | `data/findings.json` |
@@ -67,3 +68,9 @@ See [data/SOURCES.md](data/SOURCES.md). The main sources are:
 - `wordfreq` and Etymological Wordnet
 
 Known gaps and every resolved disagreement are in [data/quality-report.md](data/quality-report.md). The schema is in [data/SCHEMA.md](data/SCHEMA.md), and the build process is written up in [docs/BUILD_NOTES.md](docs/BUILD_NOTES.md).
+
+## About the game's voice
+
+Words are spoken by the browser's built-in speech voices, so quality depends on the device. The game ranks the available voices and picks the most natural English one by default. Edge's "Natural" voices, Chrome's Google voices and Apple's Enhanced or Premium voices sound far better than older system voices. On a Mac, better voices can be downloaded in the system's Spoken Content settings, and they then appear in the game's Voice menu.
+
+For consistent, human-sounding audio on every device, the next step would be pre-generating MP3s at build time with a cloud text-to-speech service. That needs an API key and isn't set up yet.

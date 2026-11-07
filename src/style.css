@@ -148,7 +148,9 @@ button.primary { background: var(--stage); color: var(--on-stage); border-color:
 :root[data-theme="dark"] button.primary { background: var(--honey); color: var(--honey-ink); border-color: var(--honey); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) button.primary { background: var(--honey); color: var(--honey-ink); border-color: var(--honey); } }
 button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible, .chip:focus-visible { outline: 2px solid var(--honey); outline-offset: 2px; }
-.answer { margin: 0; min-height: 1.6em; font-style: italic; color: var(--ink-2); }
+.answer { margin: 0; min-height: 1.6em; color: var(--ink-2); max-width: 70ch; }
+.blank { font: 600 1em var(--font-mono); letter-spacing: .05em; color: var(--ink); }
+#g-voice { max-width: min(260px, 60vw); }
 #g-form { display: flex; gap: 8px; }
 #g-input { flex: 1; min-width: 0; font: 500 22px var(--font-mono); padding: 10px 12px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); }
 .result { min-height: 1.5em; }

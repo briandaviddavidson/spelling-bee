@@ -116,6 +116,15 @@ for (const c of champions) {
   wordMap.get(key).champions.push(c.name);
 }
 const words = [...wordMap.values()];
+// Pronouncer's-card notes: part of speech, a short paraphrased definition, and an
+// original example sentence for each word (data/raw/word_notes.tsv).
+const notes = readTsv(raw('word_notes.tsv'));
+for (const w of words) {
+  const n = notes.find((x) => +x.year === w.year && fold(x.word) === fold(w.word));
+  if (!n) { qa.missing.push(`${w.year} ${w.word}: no definition or sentence`); continue; }
+  Object.assign(w, { part_of_speech: n.part_of_speech, definition: n.definition, sentence: n.sentence, meaning_source: n.meaning_source });
+  if (!fold(n.sentence).includes(fold(w.word))) qa.notes.push(`${w.year} ${w.word}: sentence does not contain the exact word form`);
+}
 const repeatWords = Object.entries(words.reduce((m, w) => ((m[fold(w.word)] ??= []).push(w.year), m), {})).filter(([, ys]) => ys.length > 1);
 for (const [w, ys] of repeatWords) qa.notes.push(`Word won more than once: “${w}” (${ys.join(', ')})`);
 

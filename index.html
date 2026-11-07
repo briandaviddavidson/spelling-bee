@@ -122,11 +122,12 @@
         <div class="placard"><b>Your turn</b><span>at the microphone</span></div>
         <div class="titles">
           <h2>Can you spell the winner?</h2>
-          <p class="caption">Hear a championship word, ask the pronouncer the questions real spellers ask, then spell it. Words are read by your browser’s built-in voice, which won’t always match the Bee’s pronouncer.</p>
+          <p class="caption">Hear a championship word, ask the pronouncer the questions real spellers ask, then spell it. Words are read by your device’s built-in voices; pick the most natural one from the Voice menu.</p>
         </div>
       </div>
       <div class="controls">
         <label for="g-decade">Words from <select id="g-decade"><option value="all">every year</option></select></label>
+        <label id="g-voice-wrap" for="g-voice" hidden>Voice <select id="g-voice"></select></label>
         <label class="sound" for="g-sound"><input type="checkbox" id="g-sound" checked /> Bell sound</label>
         <span class="score" id="g-score" aria-live="polite"></span>
       </div>
@@ -134,6 +135,8 @@
         <p class="card-label">Pronouncer’s card</p>
         <div class="asks">
           <button id="g-say" class="primary" type="button">▶ Say the word</button>
+          <button id="g-def" type="button">Definition?</button>
+          <button id="g-sentence" type="button">Use it in a sentence</button>
           <button id="g-origin" type="button">Language of origin?</button>
           <button id="g-year" type="button">What year?</button>
           <button id="g-count" type="button">How many letters?</button>
@@ -151,7 +154,7 @@
   </main>
 
   <footer>
-    <p>Champions and winning words: the Wikipedia list of champions, cross-checked against the Scripps National Spelling Bee’s history site (history.spellingbee.com), which also supplied hometowns, field sizes, prizes, venues and officials. Prize values adjusted with the Consumer Price Index (CPI-U annual averages, via the Federal Reserve Bank of Minneapolis). Word frequency from <code>wordfreq</code>; etymologies from Etymological Wordnet and Wiktionary where known.</p>
+    <p>Champions and winning words: the Wikipedia list of champions, cross-checked against the Scripps National Spelling Bee’s history site (history.spellingbee.com), which also supplied hometowns, field sizes, prizes, venues and officials. Prize values adjusted with the Consumer Price Index (CPI-U annual averages, via the Federal Reserve Bank of Minneapolis). Word frequency from <code>wordfreq</code>; etymologies from Etymological Wordnet and Wiktionary where known. Game definitions are paraphrased from Open English WordNet (CC BY 4.0), Merriam-Webster and Wiktionary; example sentences were written for this site.</p>
     <p>An independent project. Not affiliated with or endorsed by Scripps or the Scripps National Spelling Bee.</p>
     <p><a href="https://github.com/briandaviddavidson/spelling-bee">Source, data and quality report on GitHub</a></p>
   </footer>

@@ -39,6 +39,7 @@ Co-champions who spelled the same word (1950, 1957, 1962) share one row; in 2014
 | zipf | wordfreq Zipf frequency in modern English (0 = not found) |
 | origin | Language family, or "Unknown" (never guessed) |
 | origin_raw, origin_source | What the source said and which source |
+| part_of_speech, definition, sentence, meaning_source | Pronouncer's-card notes from data/raw/word_notes.tsv: a paraphrased definition and an original example sentence |
 
 ## data/processed/bees.json — one row per Bee held (98)
 
