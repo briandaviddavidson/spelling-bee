@@ -80,5 +80,29 @@ def main():
     print(f"enriched {len(words)} words; origin unknown for {len(unknown)}: {', '.join(unknown)}")
 
 
+def letter_fingerprint():
+    """Letter shares in winning words vs. a baseline of common English vocabulary.
+
+    Baseline: the 50,000 most frequent English words in wordfreq, each counted
+    once (a vocabulary baseline, so 'the' doesn't dominate). Writes
+    data/processed/letters.json.
+    """
+    import string
+    from collections import Counter
+    words = json.loads(WORDS.read_text())
+    win = Counter(c for w in words for c in fold(w["word"]) if c in string.ascii_lowercase)
+    vocab = [w for w in wordfreq.top_n_list("en", 50000) if w.isalpha() and w.isascii()]
+    base = Counter(c for w in vocab for c in w.lower())
+    wt, bt = sum(win.values()), sum(base.values())
+    out = []
+    for c in string.ascii_lowercase:
+        ws, bs = win[c] / wt, base[c] / bt
+        out.append({"letter": c, "winning_share": round(ws, 5), "baseline_share": round(bs, 5),
+                    "ratio": round(ws / bs, 3) if bs else None, "winning_count": win[c]})
+    (ROOT / "data/processed/letters.json").write_text(json.dumps(out, indent=1) + "\n")
+    print(f"letters: {wt} letters in winning words vs {bt} in {len(vocab)} baseline words")
+
+
 if __name__ == "__main__":
     main()
+    letter_fingerprint()

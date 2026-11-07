@@ -1,0 +1,454 @@
+[
+ {
+  "name": "Barrie Trinkle",
+  "champion_year": 1973,
+  "word": "vouchsafe",
+  "roles": [
+   {
+    "year": 2007,
+    "role": "judge"
+   },
+   {
+    "year": 2008,
+    "role": "judge"
+   },
+   {
+    "year": 2018,
+    "role": "judge"
+   },
+   {
+    "year": 2019,
+    "role": "judge"
+   },
+   {
+    "year": 2021,
+    "role": "judge"
+   },
+   {
+    "year": 2022,
+    "role": "judge"
+   },
+   {
+    "year": 2023,
+    "role": "judge"
+   },
+   {
+    "year": 2024,
+    "role": "judge"
+   },
+   {
+    "year": 2025,
+    "role": "judge"
+   },
+   {
+    "year": 2026,
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "name": "Katie Kerwin",
+  "champion_year": 1979,
+  "word": "maculature",
+  "roles": [
+   {
+    "year": 1985,
+    "role": "judge"
+   },
+   {
+    "year": 1986,
+    "role": "judge"
+   },
+   {
+    "year": 1987,
+    "role": "judge"
+   },
+   {
+    "year": 1988,
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "name": "Jacques Bailly",
+  "champion_year": 1980,
+  "word": "elucubrate",
+  "roles": [
+   {
+    "year": 1991,
+    "role": "pronouncer"
+   },
+   {
+    "year": 1992,
+    "role": "pronouncer"
+   },
+   {
+    "year": 1993,
+    "role": "pronouncer"
+   },
+   {
+    "year": 1994,
+    "role": "pronouncer"
+   },
+   {
+    "year": 1995,
+    "role": "pronouncer"
+   },
+   {
+    "year": 1996,
+    "role": "pronouncer"
+   },
+   {
+    "year": 1997,
+    "role": "pronouncer"
+   },
+   {
+    "year": 1998,
+    "role": "pronouncer"
+   },
+   {
+    "year": 1999,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2000,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2001,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2002,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2003,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2004,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2005,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2006,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2007,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2008,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2009,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2010,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2011,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2012,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2013,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2014,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2015,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2016,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2017,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2018,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2019,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2021,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2022,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2023,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2024,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2025,
+    "role": "pronouncer"
+   },
+   {
+    "year": 2026,
+    "role": "pronouncer"
+   }
+  ]
+ },
+ {
+  "name": "Blake Giddens",
+  "champion_year": 1983,
+  "word": "Purim",
+  "roles": [
+   {
+    "year": 1996,
+    "role": "judge"
+   },
+   {
+    "year": 1997,
+    "role": "judge"
+   },
+   {
+    "year": 1998,
+    "role": "judge"
+   },
+   {
+    "year": 1999,
+    "role": "judge"
+   },
+   {
+    "year": 2000,
+    "role": "judge"
+   },
+   {
+    "year": 2001,
+    "role": "judge"
+   },
+   {
+    "year": 2002,
+    "role": "judge"
+   },
+   {
+    "year": 2003,
+    "role": "judge"
+   },
+   {
+    "year": 2004,
+    "role": "judge"
+   },
+   {
+    "year": 2005,
+    "role": "judge"
+   },
+   {
+    "year": 2006,
+    "role": "judge"
+   },
+   {
+    "year": 2007,
+    "role": "judge"
+   },
+   {
+    "year": 2008,
+    "role": "judge"
+   },
+   {
+    "year": 2009,
+    "role": "judge"
+   },
+   {
+    "year": 2010,
+    "role": "judge"
+   },
+   {
+    "year": 2011,
+    "role": "judge"
+   },
+   {
+    "year": 2012,
+    "role": "judge"
+   },
+   {
+    "year": 2013,
+    "role": "judge"
+   },
+   {
+    "year": 2014,
+    "role": "judge"
+   },
+   {
+    "year": 2015,
+    "role": "judge"
+   },
+   {
+    "year": 2016,
+    "role": "judge"
+   },
+   {
+    "year": 2017,
+    "role": "judge"
+   },
+   {
+    "year": 2018,
+    "role": "judge"
+   },
+   {
+    "year": 2019,
+    "role": "judge"
+   },
+   {
+    "year": 2021,
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "name": "Balu Natarajan",
+  "champion_year": 1985,
+  "word": "milieu",
+  "roles": [
+   {
+    "year": 2008,
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "name": "George Thampy",
+  "champion_year": 2000,
+  "word": "demarche",
+  "roles": [
+   {
+    "year": 2012,
+    "role": "judge"
+   },
+   {
+    "year": 2013,
+    "role": "judge"
+   },
+   {
+    "year": 2014,
+    "role": "judge"
+   },
+   {
+    "year": 2015,
+    "role": "judge"
+   },
+   {
+    "year": 2016,
+    "role": "judge"
+   },
+   {
+    "year": 2017,
+    "role": "judge"
+   },
+   {
+    "year": 2018,
+    "role": "judge"
+   },
+   {
+    "year": 2019,
+    "role": "judge"
+   },
+   {
+    "year": 2022,
+    "role": "judge"
+   },
+   {
+    "year": 2023,
+    "role": "judge"
+   },
+   {
+    "year": 2024,
+    "role": "judge"
+   },
+   {
+    "year": 2025,
+    "role": "judge"
+   },
+   {
+    "year": 2026,
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "name": "Sameer Mishra",
+  "champion_year": 2008,
+  "word": "guerdon",
+  "roles": [
+   {
+    "year": 2019,
+    "role": "judge"
+   },
+   {
+    "year": 2021,
+    "role": "judge"
+   },
+   {
+    "year": 2022,
+    "role": "judge"
+   },
+   {
+    "year": 2023,
+    "role": "judge"
+   },
+   {
+    "year": 2024,
+    "role": "judge"
+   },
+   {
+    "year": 2025,
+    "role": "judge"
+   },
+   {
+    "year": 2026,
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "name": "Kavya Shivashankar",
+  "champion_year": 2009,
+  "word": "Laodicean",
+  "roles": [
+   {
+    "year": 2023,
+    "role": "judge"
+   },
+   {
+    "year": 2024,
+    "role": "judge"
+   },
+   {
+    "year": 2025,
+    "role": "judge"
+   },
+   {
+    "year": 2026,
+    "role": "judge"
+   }
+  ]
+ }
+]

@@ -1,0 +1,2561 @@
+[
+ {
+  "year": 1925,
+  "spellers": 9,
+  "prize_text": "$500 in gold pieces",
+  "prize_usd": 500,
+  "prize_note": "Paid in gold pieces.",
+  "prize_real": 9197,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. George S. Wills"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1926,
+  "spellers": 25,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 18186,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. George S. Wills"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1927,
+  "spellers": 17,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 18500,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Samuel M. North"
+  ],
+  "judges": [
+   "Joshua A. Evans",
+   "Alvin W. Miller",
+   "Rev. Dr. James S. Montgomery"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1928,
+  "spellers": 23,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 18715,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Charles E. Hill"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1929,
+  "spellers": 21,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 18715,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Charles E. Hill"
+  ],
+  "judges": [
+   "Rev. Dr. James S. Montgomery",
+   "Major General Henry T. Allen",
+   "William C. Deming"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1930,
+  "spellers": 24,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 19275,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Charles E. Hill"
+  ],
+  "judges": [
+   "Rev. Dr. James S. Montgomery",
+   "Bess Goodykoontz",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1931,
+  "spellers": 23,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 21178,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Charles E. Hill"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1932,
+  "spellers": 19,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 23669,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Charles E. Hill",
+   "Robert L. Haycock"
+  ],
+  "judges": [
+   "Dr. Belmont Farley",
+   "David Segel",
+   "Rev. Dr. James S. Montgomery"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1933,
+  "spellers": 15,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 12477,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium in Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Charles E. Hill"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1934,
+  "spellers": 19,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 12011,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Charles E. Hill"
+  ],
+  "judges": [
+   "Sen. David Walsh",
+   "Rev. Dr. James S. Montgomery",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1935,
+  "spellers": 20,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 11748,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Dr. Charles E. Hill"
+  ],
+  "judges": [
+   "Rev. Dr. James S. Montgomery",
+   "Dr. Belmont Farley",
+   "T.D. Martin"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1936,
+  "spellers": 17,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 11579,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Harold F. Harding"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1937,
+  "spellers": 16,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 11177,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Harold F. Harding"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1938,
+  "spellers": 22,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 11415,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Harold F. Harding"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1939,
+  "spellers": 21,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 11579,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Harold F. Harding"
+  ],
+  "judges": [
+   "John H. Lloyd",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1940,
+  "spellers": 22,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 11496,
+  "cpi_base_year": 2025,
+  "venue": "National Museum Auditorium",
+  "venue_full": "National Museum Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8913,
+  "venue_lon": -77.0259,
+  "pronouncers": [
+   "Harold F. Harding"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1941,
+  "spellers": 29,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 10949,
+  "cpi_base_year": 2025,
+  "venue": "National Press Club Auditorium",
+  "venue_full": "National Press Club Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89658,
+  "venue_lon": -77.03212,
+  "pronouncers": [
+   "Dr. W. Hayes Yeager"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1942,
+  "spellers": 26,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 9874,
+  "cpi_base_year": 2025,
+  "venue": "National Press Club Auditorium",
+  "venue_full": "National Press Club Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89658,
+  "venue_lon": -77.03212,
+  "pronouncers": [
+   "Dr. W. Hayes Yeager"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1946,
+  "spellers": 29,
+  "prize_text": "$500 in war bonds plus a $150 cash prize",
+  "prize_usd": 650,
+  "prize_note": "$500 in war bonds (face value) plus $150 cash.",
+  "prize_real": 10730,
+  "cpi_base_year": 2025,
+  "venue": "National Press Club Auditorium",
+  "venue_full": "National Press Club Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89658,
+  "venue_lon": -77.03212,
+  "pronouncers": [
+   "Harold F. Harding"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1947,
+  "spellers": 34,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 7217,
+  "cpi_base_year": 2025,
+  "venue": "National Press Club Auditorium",
+  "venue_full": "National Press Club Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89658,
+  "venue_lon": -77.03212,
+  "pronouncers": [
+   "Harold F. Harding"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1948,
+  "spellers": 40,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 6706,
+  "cpi_base_year": 2025,
+  "venue": "National Press Club Auditorium",
+  "venue_full": "National Press Club Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89658,
+  "venue_lon": -77.03212,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1949,
+  "spellers": 49,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 6763,
+  "cpi_base_year": 2025,
+  "venue": "National Press Club Auditorium",
+  "venue_full": "National Press Club Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89658,
+  "venue_lon": -77.03212,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1950,
+  "spellers": 50,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 6678,
+  "cpi_base_year": 2025,
+  "venue": "National Press Club Auditorium",
+  "venue_full": "National Press Club Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89658,
+  "venue_lon": -77.03212,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 2,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1951,
+  "spellers": 51,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 6190,
+  "cpi_base_year": 2025,
+  "venue": "National Press Club Auditorium",
+  "venue_full": "National Press Club Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89658,
+  "venue_lon": -77.03212,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1952,
+  "spellers": 51,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 6051,
+  "cpi_base_year": 2025,
+  "venue": "Department of Commerce Auditorium",
+  "venue_full": "Department of Commerce Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8943,
+  "venue_lon": -77.0328,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1953,
+  "spellers": 53,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 6006,
+  "cpi_base_year": 2025,
+  "venue": "Department of Commerce Auditorium",
+  "venue_full": "Department of Commerce Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8943,
+  "venue_lon": -77.0328,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1954,
+  "spellers": 57,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 5983,
+  "cpi_base_year": 2025,
+  "venue": "Department of Commerce Auditorium",
+  "venue_full": "Department of Commerce Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8943,
+  "venue_lon": -77.0328,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1955,
+  "spellers": 62,
+  "prize_text": "$500",
+  "prize_usd": 500,
+  "prize_note": null,
+  "prize_real": 6006,
+  "cpi_base_year": 2025,
+  "venue": "Department of Commerce Auditorium",
+  "venue_full": "Department of Commerce Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8943,
+  "venue_lon": -77.0328,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1956,
+  "spellers": 63,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 11835,
+  "cpi_base_year": 2025,
+  "venue": "Department of Commerce Auditorium",
+  "venue_full": "Department of Commerce Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8943,
+  "venue_lon": -77.0328,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1957,
+  "spellers": 67,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 11456,
+  "cpi_base_year": 2025,
+  "venue": "Department of Commerce Auditorium",
+  "venue_full": "Department of Commerce Auditorium, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.8943,
+  "venue_lon": -77.0328,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Mrs. Wilford L. White",
+   "Dr. Belmont Farley"
+  ],
+  "champions": 2,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1958,
+  "spellers": 68,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 11138,
+  "cpi_base_year": 2025,
+  "venue": "Sheraton-Park Hotel",
+  "venue_full": "Sheraton-Park Hotel at the Sheraton Hall, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.925,
+  "venue_lon": -77.05361111,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Dr. Belmont Farley",
+   "Dr. Franklin Dunham"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1959,
+  "spellers": 70,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 11024,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Dr. Belmont Farley",
+   "Mrs. Bessie W. Cramer"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1960,
+  "spellers": 73,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 10875,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel in Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Benson S. Alleman"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Dr. Belmont Farley",
+   "Mrs. Bessie W. Cramer"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1961,
+  "spellers": 73,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 10766,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Dr. Belmont Farley",
+   "Mrs. Bessie W. Cramer"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1962,
+  "spellers": 70,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 10624,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "William Harold Martin",
+   "Dr. Belmont Farley",
+   "Mrs. Bessie W. Cramer"
+  ],
+  "champions": 2,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1963,
+  "spellers": 69,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 10520,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Belmont Farley",
+   "Mrs. Bessie W. Cramer",
+   "John H. Lloyd"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1964,
+  "spellers": 70,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 10384,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Mrs. Bessie W. Cramer",
+   "John H. Lloyd",
+   "Leroy C. Dillard"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1965,
+  "spellers": 70,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 10219,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "John H. Lloyd",
+   "Leroy C. Dillard",
+   "Beatrice M. Gudridge"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1966,
+  "spellers": 71,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 9905,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "John H. Lloyd",
+   "Leroy C. Dillard",
+   "Beatrice M. Gudridge"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1967,
+  "spellers": 73,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 9638,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "John H. Lloyd",
+   "Leroy C. Dillard",
+   "Professor George E. Salt"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1968,
+  "spellers": 75,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 9250,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "John H. Lloyd",
+   "Leroy C. Dillard",
+   "Professor George E. Salt"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1969,
+  "spellers": 73,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 8771,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "John H. Lloyd",
+   "Leroy C. Dillard",
+   "Professor George E. Salt"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1970,
+  "spellers": 74,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 8296,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1971,
+  "spellers": 77,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 7948,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel (Grand Ballroom), Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "John H. Lloyd"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1972,
+  "spellers": 79,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 7701,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "John H. Lloyd"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1973,
+  "spellers": 78,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 7250,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "John H. Lloyd"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1974,
+  "spellers": 80,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 6529,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "John H. Lloyd"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1975,
+  "spellers": 79,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 5983,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "John H. Lloyd"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1976,
+  "spellers": 86,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 5657,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "John H. Lloyd"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1977,
+  "spellers": 94,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 5312,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "John H. Lloyd"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1978,
+  "spellers": 106,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 4937,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Leroy C. Dillard",
+   "John H. Lloyd",
+   "Dr. Robert E. Baker"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1979,
+  "spellers": 109,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 4434,
+  "cpi_base_year": 2025,
+  "venue": "Mayflower Hotel",
+  "venue_full": "Mayflower Hotel, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.90440278,
+  "venue_lon": -77.03980278,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Al Kuettner",
+   "Mary Brooks"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1980,
+  "spellers": 112,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 3907,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Richard R. Baker"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Al Kuettner",
+   "Mary Brooks"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1981,
+  "spellers": 120,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 3541,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton at the Presidential Ballroom, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Al Kuettner",
+   "Mary Brooks"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1982,
+  "spellers": 126,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 3336,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Al Kuettner",
+   "Mary Brooks"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1983,
+  "spellers": 137,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 3232,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Al Kuettner",
+   "Mary Brooks"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1984,
+  "spellers": 151,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 3098,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Lynn Higgison"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1985,
+  "spellers": 168,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 2992,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Katie Kerwin"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1986,
+  "spellers": 174,
+  "prize_text": "$1,000",
+  "prize_usd": 1000,
+  "prize_note": null,
+  "prize_real": 2937,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Katie Kerwin"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1987,
+  "spellers": 185,
+  "prize_text": "$1,500",
+  "prize_usd": 1500,
+  "prize_note": null,
+  "prize_real": 4250,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton at the Presidential Ballroom, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Katie Kerwin"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1988,
+  "spellers": 200,
+  "prize_text": "$1,500",
+  "prize_usd": 1500,
+  "prize_note": null,
+  "prize_real": 4082,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Katie Kerwin"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1989,
+  "spellers": 222,
+  "prize_text": "$1,500",
+  "prize_usd": 1500,
+  "prize_note": null,
+  "prize_real": 3894,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "John M. Scott"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1990,
+  "spellers": 226,
+  "prize_text": "$5,000",
+  "prize_usd": 5000,
+  "prize_note": null,
+  "prize_real": 12314,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Caesar A. Carrino"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "John M. Scott"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1991,
+  "spellers": 227,
+  "prize_text": "$5,000",
+  "prize_usd": 5000,
+  "prize_note": null,
+  "prize_real": 11817,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton in Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "John M. Scott"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1992,
+  "spellers": 227,
+  "prize_text": "$5,000",
+  "prize_usd": 5000,
+  "prize_note": null,
+  "prize_real": 11472,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "John M. Scott"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1993,
+  "spellers": 235,
+  "prize_text": "$5,000",
+  "prize_usd": 5000,
+  "prize_note": null,
+  "prize_real": 11138,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "John M. Scott"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1994,
+  "spellers": 238,
+  "prize_text": "$5,000",
+  "prize_usd": 5000,
+  "prize_note": null,
+  "prize_real": 10860,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton at the Presidential Ballroom, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Dr. Robert E. Baker",
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "John M. Scott"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1995,
+  "spellers": 247,
+  "prize_text": "$5,000",
+  "prize_usd": 5000,
+  "prize_note": null,
+  "prize_real": 10561,
+  "cpi_base_year": 2025,
+  "venue": "Capital Hilton",
+  "venue_full": "Capital Hilton, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.903,
+  "venue_lon": -77.036,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Dr. Ed Low",
+   "Linda Picard Wood"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1996,
+  "spellers": 247,
+  "prize_text": "$5,000",
+  "prize_usd": 5000,
+  "prize_note": null,
+  "prize_real": 10258,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Dr. Ed Low",
+   "Linda Picard Wood",
+   "Blake Giddens"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1997,
+  "spellers": 245,
+  "prize_text": "$5,000",
+  "prize_usd": 5000,
+  "prize_note": null,
+  "prize_real": 10028,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Dr. Ed Low",
+   "Linda Picard Wood",
+   "Blake Giddens"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 1998,
+  "spellers": 250,
+  "prize_text": "$10,000",
+  "prize_usd": 10000,
+  "prize_note": null,
+  "prize_real": 19748,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Linda Picard Wood",
+   "Blake Giddens"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": "First champion from outside the United States (Kingston, Jamaica)."
+ },
+ {
+  "year": 1999,
+  "spellers": 249,
+  "prize_text": "$10,000",
+  "prize_usd": 10000,
+  "prize_note": null,
+  "prize_real": 19322,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Linda Picard Wood",
+   "Blake Giddens"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2000,
+  "spellers": 248,
+  "prize_text": "$10,000",
+  "prize_usd": 10000,
+  "prize_note": null,
+  "prize_real": 18693,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Blake Giddens"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2001,
+  "spellers": 248,
+  "prize_text": "$10,000",
+  "prize_usd": 10000,
+  "prize_note": null,
+  "prize_real": 18176,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Leroy C. Dillard",
+   "Mary Brooks",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Blake Giddens",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2002,
+  "spellers": 250,
+  "prize_text": "$12,000",
+  "prize_usd": 12000,
+  "prize_note": null,
+  "prize_real": 21472,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Alex J. Cameron",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Leroy C. Dillard",
+   "Dr. Sandra C. Harrell",
+   "Mary Brooks",
+   "Dr. Ed Low",
+   "Blake Giddens",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2003,
+  "spellers": 251,
+  "prize_text": "$12,000",
+  "prize_usd": 12000,
+  "prize_note": null,
+  "prize_real": 20993,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Blake Giddens",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2004,
+  "spellers": 265,
+  "prize_text": "$12,000",
+  "prize_usd": 12000,
+  "prize_note": null,
+  "prize_real": 20449,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Blake Giddens",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2005,
+  "spellers": 273,
+  "prize_text": "$12,000",
+  "prize_usd": 12000,
+  "prize_note": null,
+  "prize_real": 19779,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Blake Giddens",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2006,
+  "spellers": 275,
+  "prize_text": "$20,000",
+  "prize_usd": 20000,
+  "prize_note": null,
+  "prize_real": 31935,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Blake Giddens",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2007,
+  "spellers": 286,
+  "prize_text": "$20,000",
+  "prize_usd": 20000,
+  "prize_note": null,
+  "prize_real": 31056,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Dr. Michelle M. Mehta",
+   "James G. Lowe",
+   "Barrie Trinkle"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2008,
+  "spellers": 288,
+  "prize_text": "$30,000",
+  "prize_usd": 30000,
+  "prize_note": null,
+  "prize_real": 44854,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Sandra C. Harrell",
+   "Dr. Ed Low",
+   "Dr. Balu Natarajan",
+   "Dr. Michelle M. Mehta",
+   "James G. Lowe",
+   "Barrie Trinkle"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2009,
+  "spellers": 293,
+  "prize_text": "$30,000",
+  "prize_usd": 30000,
+  "prize_note": null,
+  "prize_real": 45021,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Ed Low",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2010,
+  "spellers": 273,
+  "prize_text": "$30,000",
+  "prize_usd": 30000,
+  "prize_note": null,
+  "prize_real": 44278,
+  "cpi_base_year": 2025,
+  "venue": "Grand Hyatt Washington",
+  "venue_full": "Grand Hyatt Washington, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.899467,
+  "venue_lon": -77.026532,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Ed Low",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2011,
+  "spellers": 275,
+  "prize_text": "$30,000",
+  "prize_usd": 30000,
+  "prize_note": null,
+  "prize_real": 42939,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Ed Low",
+   "Dr. Michelle M. Mehta"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2012,
+  "spellers": 278,
+  "prize_text": "$30,000",
+  "prize_usd": 30000,
+  "prize_note": null,
+  "prize_real": 42060,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Joyceline Coleman",
+   "Blake Giddens",
+   "George Thampy"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2013,
+  "spellers": 281,
+  "prize_text": "$30,000",
+  "prize_usd": 30000,
+  "prize_note": null,
+  "prize_real": 41446,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Ed Low",
+   "George Thampy"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2014,
+  "spellers": 281,
+  "prize_text": "$30,000",
+  "prize_usd": 30000,
+  "prize_note": null,
+  "prize_real": 40798,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Ed Low",
+   "George Thampy"
+  ],
+  "champions": 2,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2015,
+  "spellers": 285,
+  "prize_text": "$30,000",
+  "prize_usd": 30000,
+  "prize_note": null,
+  "prize_real": 40747,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Ed Low",
+   "George Thampy"
+  ],
+  "champions": 2,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2016,
+  "spellers": 283,
+  "prize_text": "$40,000",
+  "prize_usd": 40000,
+  "prize_note": null,
+  "prize_real": 53650,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Ed Low",
+   "George Thampy"
+  ],
+  "champions": 2,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2017,
+  "spellers": 291,
+  "prize_text": "$40,000",
+  "prize_usd": 40000,
+  "prize_note": null,
+  "prize_real": 52534,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Dr. Ed Low",
+   "George Thampy"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2018,
+  "spellers": 519,
+  "prize_text": "$40,000",
+  "prize_usd": 40000,
+  "prize_note": null,
+  "prize_real": 51278,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "George Thampy",
+   "Barrie Trinkle",
+   "Kristin Hawkins"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2019,
+  "spellers": 567,
+  "prize_text": "$50,000",
+  "prize_usd": 50000,
+  "prize_note": null,
+  "prize_real": 62945,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema",
+   "Dr. Kevin Moch"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "George Thampy",
+   "Barrie Trinkle",
+   "Kristin Hawkins",
+   "Sameer Mishra"
+  ],
+  "champions": 8,
+  "spell_off": false,
+  "note": "The Bee ran out of words hard enough to separate the finalists: eight co-champions."
+ },
+ {
+  "year": 2021,
+  "spellers": 209,
+  "prize_text": "$50,000",
+  "prize_usd": 50000,
+  "prize_note": null,
+  "prize_real": 59391,
+  "cpi_base_year": 2025,
+  "venue": "ESPN Wide World of Sports Complex",
+  "venue_full": "ESPN Wide World of Sports Complex at the Walt Disney World Resort, Orlando, Florida",
+  "venue_city": "Orlando, Florida",
+  "venue_lat": 28.33708333,
+  "venue_lon": -81.556,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema",
+   "Dr. Kevin Moch"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Blake Giddens",
+   "Ben Zimmer",
+   "Barrie Trinkle",
+   "Sameer Mishra",
+   "Frank Cahill",
+   "Kristin Hawkins"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": "Format overhaul: preliminary test dropped; held at ESPN Wide World of Sports, Florida."
+ },
+ {
+  "year": 2022,
+  "spellers": 234,
+  "prize_text": "$50,000",
+  "prize_usd": 50000,
+  "prize_note": null,
+  "prize_real": 54988,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema",
+   "Dr. Kevin Moch"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Sameer Mishra",
+   "Barrie Trinkle",
+   "Ben Zimmer",
+   "Frank Cahill",
+   "Kristin Hawkins",
+   "George Thampy"
+  ],
+  "champions": 1,
+  "spell_off": true,
+  "note": null
+ },
+ {
+  "year": 2023,
+  "spellers": 231,
+  "prize_text": "$50,000",
+  "prize_usd": 50000,
+  "prize_note": null,
+  "prize_real": 52822,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema",
+   "Dr. Kevin Moch",
+   "Christian Axelgard"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Dr. Kavya Shivashankar",
+   "Barrie Trinkle",
+   "Peter Sokolowski",
+   "Sameer Mishra",
+   "Ben Zimmer",
+   "Kristin Hawkins",
+   "George Thampy",
+   "Frank Cahill"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2024,
+  "spellers": 245,
+  "prize_text": "$50,000",
+  "prize_usd": 50000,
+  "prize_note": null,
+  "prize_real": 51307,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Dr. Jacques Bailly",
+   "Dr. Brian Sietsema",
+   "Dr. Kevin Moch",
+   "Christian Axelgard"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Dr. Kavya Shivashankar",
+   "Barrie Trinkle",
+   "Peter Sokolowski",
+   "Sameer Mishra",
+   "Ben Zimmer",
+   "Kristin Hawkins",
+   "George Thampy",
+   "Frank Cahill"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2025,
+  "spellers": 242,
+  "prize_text": "$50,000",
+  "prize_usd": 50000,
+  "prize_note": null,
+  "prize_real": 50000,
+  "cpi_base_year": 2025,
+  "venue": "Gaylord National Resort & Convention Center",
+  "venue_full": "Gaylord National Resort & Convention Center, National Harbor, Maryland",
+  "venue_city": "National Harbor, Maryland",
+  "venue_lat": 38.78181,
+  "venue_lon": -77.01653,
+  "pronouncers": [
+   "Christian Axelgard",
+   "Dr. Brian Sietsema",
+   "Dr. Kevin Moch",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Barrie Trinkle",
+   "Ben Zimmer",
+   "Dr. Kavya Shivashankar",
+   "George Thampy",
+   "Sameer Mishra",
+   "Peter Sokolowski",
+   "Kristin Hawkins"
+  ],
+  "champions": 1,
+  "spell_off": false,
+  "note": null
+ },
+ {
+  "year": 2026,
+  "spellers": 247,
+  "prize_text": "$50,000",
+  "prize_usd": 50000,
+  "prize_note": null,
+  "prize_real": 48304,
+  "cpi_base_year": 2025,
+  "venue": "DAR Constitution Hall",
+  "venue_full": "DAR Constitution Hall, Washington, D.C.",
+  "venue_city": "Washington, D.C.",
+  "venue_lat": 38.89388889,
+  "venue_lon": -77.04111111,
+  "pronouncers": [
+   "Christian Axelgard",
+   "Dr. Brian Sietsema",
+   "Dr. Kevin Moch",
+   "Dr. Jacques Bailly"
+  ],
+  "judges": [
+   "Mary Brooks",
+   "Barrie Trinkle",
+   "Ben Zimmer",
+   "Dr. Kavya Shivashankar",
+   "George Thampy",
+   "Sameer Mishra",
+   "Peter Sokolowski",
+   "Kristin Hawkins",
+   "Frank Cahill"
+  ],
+  "champions": 1,
+  "spell_off": true,
+  "note": null
+ }
+]

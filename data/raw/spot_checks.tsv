@@ -5,3 +5,7 @@ year	champion	field_checked	expected	source_value	source_url	result
 1967	Jennifer Reinke	age, sponsor, word	14; Omaha World-Herald; chihuahua	14; Omaha World-Herald; chihuahua (lowercase)	https://history.spellingbee.com/year/1967/	pass
 1984	Daniel Greenblatt	age, sponsor, word	13; Loudoun Times-Mirror; luge	13; Loudoun Times-Mirror; luge	https://history.spellingbee.com/year/1984/	pass
 2016	Jairam Hathwar & Nihar Janga	age, sponsor, word	13, 11; Corning Rotary Club, Houston Public Media; Feldenkrais, gesellschaft	13, 11; same; same	https://history.spellingbee.com/year/2016/	pass
+1985	Balu Natarajan	spellers, prize, venue, hometown	168; $1,000; Capital Hilton; Bolingbrook, Illinois	168; $1,000; Capital Hilton; Bolingbrook, Illinois (separate fetch of the same page during planning)	https://history.spellingbee.com/year/1985/	pass
+2018	Karthik Nemmani	spellers, prize, venue, hometown	519; $40,000; Gaylord National; McKinney, Texas	519; $40,000; Gaylord National; McKinney, Texas (separate fetch during planning)	https://history.spellingbee.com/year/2018/	pass
+2015	Vanya Shivashankar	hometown, prize	Olathe, Kansas; $30,000	Olathe, Kansas; $30,000 (targeted re-read after the first extraction omitted her row)	https://history.spellingbee.com/year/2015/	pass
+all	all 111 Wikipedia rows	year, word, winner	snapshot data/raw/wikipedia_list.tsv	live Wikipedia wikitext fetched from Brian's Mac, 2026-11-06: 111 of 111 rows matched	https://en.wikipedia.org/wiki/List_of_Scripps_National_Spelling_Bee_champions	pass

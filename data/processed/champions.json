@@ -18,7 +18,15 @@
   "lon": -85.75941,
   "word": "gladiolus",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Louisville, Kentucky",
+  "home_city": "Louisville",
+  "home_region": "Kentucky",
+  "home_state": "KY",
+  "home_census_region": "South",
+  "home_lat": 38.25424,
+  "home_lon": -85.75941,
+  "miles_to_venue": 474
  },
  {
   "year": 1926,
@@ -39,7 +47,15 @@
   "lon": -85.75941,
   "word": "cerise",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Clarkson, Kentucky",
+  "home_city": "Clarkson",
+  "home_region": "Kentucky",
+  "home_state": "KY",
+  "home_census_region": "South",
+  "home_lat": 37.49472222,
+  "home_lon": -86.22277778,
+  "miles_to_venue": 508
  },
  {
   "year": 1927,
@@ -60,7 +76,15 @@
   "lon": -81.51901,
   "word": "abrogate",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Congress, Ohio",
+  "home_city": "Congress",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 40.92527778,
+  "home_lon": -82.05583333,
+  "miles_to_venue": 301
  },
  {
   "year": 1928,
@@ -81,7 +105,15 @@
   "lon": -86.25001,
   "word": "knack",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "South Bend, Indiana",
+  "home_city": "South Bend",
+  "home_region": "Indiana",
+  "home_state": "IN",
+  "home_census_region": "Midwest",
+  "home_lat": 41.68338,
+  "home_lon": -86.25001,
+  "miles_to_venue": 523
  },
  {
   "year": 1929,
@@ -102,7 +134,15 @@
   "lon": -95.94043,
   "word": "luxuriance",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Omaha, Nebraska",
+  "home_city": "Omaha",
+  "home_region": "Nebraska",
+  "home_state": "NE",
+  "home_census_region": "Midwest",
+  "home_lat": 41.25626,
+  "home_lon": -95.94043,
+  "miles_to_venue": 1011
  },
  {
   "year": 1930,
@@ -123,7 +163,15 @@
   "lon": -93.60911,
   "word": "albumen",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Council Bluffs, Iowa",
+  "home_city": "Council Bluffs",
+  "home_region": "Iowa",
+  "home_state": "IA",
+  "home_census_region": "Midwest",
+  "home_lat": 41.26194,
+  "home_lon": -95.86083,
+  "miles_to_venue": 1007
  },
  {
   "year": 1931,
@@ -144,7 +192,15 @@
   "lon": -90.40318,
   "word": "fracas",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "White Hall, Illinois",
+  "home_city": "White Hall",
+  "home_region": "Illinois",
+  "home_state": "IL",
+  "home_census_region": "Midwest",
+  "home_lat": 39.43699,
+  "home_lon": -90.40318,
+  "miles_to_venue": 717
  },
  {
   "year": 1932,
@@ -165,7 +221,15 @@
   "lon": -93.60911,
   "word": "invulnerable",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Muscatine, Iowa",
+  "home_city": "Muscatine",
+  "home_region": "Iowa",
+  "home_state": "IA",
+  "home_census_region": "Midwest",
+  "home_lat": 41.42447,
+  "home_lon": -91.04321,
+  "miles_to_venue": 760
  },
  {
   "year": 1933,
@@ -186,7 +250,15 @@
   "lon": -81.51901,
   "word": "torsion",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Twinsburg, Ohio",
+  "home_city": "Twinsburg",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 41.31256,
+  "home_lon": -81.44011,
+  "miles_to_venue": 287
  },
  {
   "year": 1934,
@@ -207,7 +279,15 @@
   "lon": -70.2589,
   "word": "brethren",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Gray, Maine",
+  "home_city": "Gray",
+  "home_region": "Maine",
+  "home_state": "ME",
+  "home_census_region": "Northeast",
+  "home_lat": 43.88222222,
+  "home_lon": -70.35527778,
+  "miles_to_venue": 488
  },
  {
   "year": 1935,
@@ -228,7 +308,15 @@
   "lon": -81.51901,
   "word": "intelligible",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Coventry, Ohio",
+  "home_city": "Coventry",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 41.00444444,
+  "home_lon": -81.52944444,
+  "miles_to_venue": 280
  },
  {
   "year": 1936,
@@ -249,7 +337,15 @@
   "lon": -93.60911,
   "word": "eczema",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Stuart, Iowa",
+  "home_city": "Stuart",
+  "home_region": "Iowa",
+  "home_state": "IA",
+  "home_census_region": "Midwest",
+  "home_lat": 41.50332,
+  "home_lon": -94.31857,
+  "miles_to_venue": 929
  },
  {
   "year": 1937,
@@ -270,7 +366,15 @@
   "lon": -85.75941,
   "word": "promiscuous",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Louisville, Kentucky",
+  "home_city": "Louisville",
+  "home_region": "Kentucky",
+  "home_state": "KY",
+  "home_census_region": "South",
+  "home_lat": 38.25424,
+  "home_lon": -85.75941,
+  "miles_to_venue": 474
  },
  {
   "year": 1938,
@@ -291,7 +395,15 @@
   "lon": -85.75941,
   "word": "sanitarium",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Elizabeth, Indiana",
+  "home_city": "Elizabeth",
+  "home_region": "Indiana",
+  "home_state": "IN",
+  "home_census_region": "Midwest",
+  "home_lat": 38.12416667,
+  "home_lon": -85.97361111,
+  "miles_to_venue": 486
  },
  {
   "year": 1939,
@@ -312,7 +424,15 @@
   "lon": -71.80229,
   "word": "canonical",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Auburn, Massachusetts",
+  "home_city": "Auburn",
+  "home_region": "Massachusetts",
+  "home_state": "MA",
+  "home_census_region": "Northeast",
+  "home_lat": 42.19454,
+  "home_lon": -71.83563,
+  "miles_to_venue": 355
  },
  {
   "year": 1940,
@@ -333,7 +453,15 @@
   "lon": -83.92074,
   "word": "therapy",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Cookeville, Tennessee",
+  "home_city": "Cookeville",
+  "home_region": "Tennessee",
+  "home_state": "TN",
+  "home_census_region": "South",
+  "home_lat": 36.16284,
+  "home_lon": -85.50164,
+  "miles_to_venue": 501
  },
  {
   "year": 1941,
@@ -354,7 +482,15 @@
   "lon": -83.04575,
   "word": "initials",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Detroit, Michigan",
+  "home_city": "Detroit",
+  "home_region": "Michigan",
+  "home_state": "MI",
+  "home_census_region": "Midwest",
+  "home_lat": 42.33143,
+  "home_lon": -83.04575,
+  "miles_to_venue": 395
  },
  {
   "year": 1942,
@@ -375,7 +511,15 @@
   "lon": -106.48693,
   "word": "sacrilegious",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "El Paso, Texas",
+  "home_city": "El Paso",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 31.75872,
+  "home_lon": -106.48693,
+  "miles_to_venue": 1724
  },
  {
   "year": 1946,
@@ -396,7 +540,15 @@
   "lon": -93.60911,
   "word": "semaphore",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Woodbine, Iowa",
+  "home_city": "Woodbine",
+  "home_region": "Iowa",
+  "home_state": "IA",
+  "home_census_region": "Midwest",
+  "home_lat": 41.73832,
+  "home_lon": -95.70278,
+  "miles_to_venue": 1001
  },
  {
   "year": 1947,
@@ -417,7 +569,15 @@
   "lon": -84.38798,
   "word": "chlorophyll",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Thomaston, Georgia",
+  "home_city": "Thomaston",
+  "home_region": "Georgia",
+  "home_state": "GA",
+  "home_census_region": "South",
+  "home_lat": 32.88819,
+  "home_lon": -84.32659,
+  "miles_to_venue": 582
  },
  {
   "year": 1948,
@@ -438,7 +598,15 @@
   "lon": -81.51901,
   "word": "psychiatry",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Ravenna, Ohio",
+  "home_city": "Ravenna",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 41.15756,
+  "home_lon": -81.24205,
+  "miles_to_venue": 272
  },
  {
   "year": 1949,
@@ -459,7 +627,15 @@
   "lon": -81.37845,
   "word": "dulcimer",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Canton, Ohio",
+  "home_city": "Canton",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 40.79895,
+  "home_lon": -81.37845,
+  "miles_to_venue": 265
  },
  {
   "year": 1950,
@@ -480,7 +656,15 @@
   "lon": -81.69541,
   "word": "meticulosity",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "East Cleveland, Ohio",
+  "home_city": "East Cleveland",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 41.53311,
+  "home_lon": -81.57901,
+  "miles_to_venue": 301
  },
  {
   "year": 1950,
@@ -501,7 +685,15 @@
   "lon": -84.38798,
   "word": "meticulosity",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "College Park, Georgia",
+  "home_city": "College Park",
+  "home_region": "Georgia",
+  "home_state": "GA",
+  "home_census_region": "South",
+  "home_lat": 33.65344,
+  "home_lon": -84.44937,
+  "miles_to_venue": 549
  },
  {
   "year": 1951,
@@ -522,7 +714,15 @@
   "lon": -90.04898,
   "word": "insouciant",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Memphis, Tennessee",
+  "home_city": "Memphis",
+  "home_region": "Tennessee",
+  "home_state": "TN",
+  "home_census_region": "South",
+  "home_lat": 35.14953,
+  "home_lon": -90.04898,
+  "miles_to_venue": 762
  },
  {
   "year": 1952,
@@ -543,7 +743,15 @@
   "lon": -80.24422,
   "word": "vignette",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Hudson, North Carolina",
+  "home_city": "Hudson",
+  "home_region": "North Carolina",
+  "home_state": "NC",
+  "home_census_region": "South",
+  "home_lat": 35.84846,
+  "home_lon": -81.49593,
+  "miles_to_venue": 323
  },
  {
   "year": 1953,
@@ -564,7 +772,15 @@
   "lon": -112.07404,
   "word": "soubrette",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Phoenix, Arizona",
+  "home_city": "Phoenix",
+  "home_region": "Arizona",
+  "home_state": "AZ",
+  "home_census_region": "West",
+  "home_lat": 33.44838,
+  "home_lon": -112.07404,
+  "miles_to_venue": 1978
  },
  {
   "year": 1954,
@@ -585,7 +801,15 @@
   "lon": -75.3399,
   "word": "transept",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Norristown, Pennsylvania",
+  "home_city": "Norristown",
+  "home_region": "Pennsylvania",
+  "home_state": "PA",
+  "home_census_region": "Northeast",
+  "home_lat": 40.1215,
+  "home_lon": -75.3399,
+  "miles_to_venue": 124
  },
  {
   "year": 1955,
@@ -606,7 +830,15 @@
   "lon": -90.19789,
   "word": "crustaceology",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Granite City, Illinois",
+  "home_city": "Granite City",
+  "home_region": "Illinois",
+  "home_state": "IL",
+  "home_census_region": "Midwest",
+  "home_lat": 38.70144,
+  "home_lon": -90.14872,
+  "miles_to_venue": 706
  },
  {
   "year": 1956,
@@ -627,7 +859,15 @@
   "lon": -79.99589,
   "word": "condominium",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Pittsburgh, Pennsylvania",
+  "home_city": "Pittsburgh",
+  "home_region": "Pennsylvania",
+  "home_state": "PA",
+  "home_census_region": "Northeast",
+  "home_lat": 40.44062,
+  "home_lon": -79.99589,
+  "miles_to_venue": 190
  },
  {
   "year": 1957,
@@ -648,7 +888,15 @@
   "lon": -104.9847,
   "word": "schappe",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Byers, Colorado",
+  "home_city": "Byers",
+  "home_region": "Colorado",
+  "home_state": "CO",
+  "home_census_region": "West",
+  "home_lat": 39.71137,
+  "home_lon": -104.22774,
+  "miles_to_venue": 1450
  },
  {
   "year": 1957,
@@ -669,7 +917,15 @@
   "lon": -81.37845,
   "word": "schappe",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Navarre, Ohio",
+  "home_city": "Navarre",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 40.7245,
+  "home_lon": -81.52207,
+  "miles_to_venue": 270
  },
  {
   "year": 1958,
@@ -690,7 +946,15 @@
   "lon": -95.67804,
   "word": "syllepsis",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "McPherson, Kansas",
+  "home_city": "McPherson",
+  "home_region": "Kansas",
+  "home_state": "KS",
+  "home_census_region": "Midwest",
+  "home_lat": 38.37084,
+  "home_lon": -97.66421,
+  "miles_to_venue": 1110
  },
  {
   "year": 1959,
@@ -711,7 +975,15 @@
   "lon": -104.9847,
   "word": "catamaran",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Byers, Colorado",
+  "home_city": "Byers",
+  "home_region": "Colorado",
+  "home_state": "CO",
+  "home_census_region": "West",
+  "home_lat": 39.71137,
+  "home_lon": -104.22774,
+  "miles_to_venue": 1449
  },
  {
   "year": 1960,
@@ -732,7 +1004,15 @@
   "lon": -83.92074,
   "word": "eudaemonic",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Oak Ridge, Tennessee",
+  "home_city": "Oak Ridge",
+  "home_region": "Tennessee",
+  "home_state": "TN",
+  "home_census_region": "South",
+  "home_lat": 36.01036,
+  "home_lon": -84.26964,
+  "miles_to_venue": 444
  },
  {
   "year": 1961,
@@ -753,7 +1033,15 @@
   "lon": -95.99277,
   "word": "smaragdine",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Tulsa, Oklahoma",
+  "home_city": "Tulsa",
+  "home_region": "Oklahoma",
+  "home_state": "OK",
+  "home_census_region": "South",
+  "home_lat": 36.15398,
+  "home_lon": -95.99277,
+  "miles_to_venue": 1054
  },
  {
   "year": 1962,
@@ -774,7 +1062,15 @@
   "lon": -106.48693,
   "word": "esquamulose",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Roswell, New Mexico",
+  "home_city": "Roswell",
+  "home_region": "New Mexico",
+  "home_state": "NM",
+  "home_census_region": "West",
+  "home_lat": 33.39437,
+  "home_lon": -104.52491,
+  "miles_to_venue": 1573
  },
  {
   "year": 1962,
@@ -795,7 +1091,15 @@
   "lon": -90.19789,
   "word": "esquamulose",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Hardin, Illinois",
+  "home_city": "Hardin",
+  "home_region": "Illinois",
+  "home_state": "IL",
+  "home_census_region": "Midwest",
+  "home_lat": 39.15671,
+  "home_lon": -90.6179,
+  "miles_to_venue": 728
  },
  {
   "year": 1963,
@@ -816,7 +1120,15 @@
   "lon": -83.92074,
   "word": "equipage",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Oak Ridge, Tennessee",
+  "home_city": "Oak Ridge",
+  "home_region": "Tennessee",
+  "home_state": "TN",
+  "home_census_region": "South",
+  "home_lat": 36.01036,
+  "home_lon": -84.26964,
+  "miles_to_venue": 444
  },
  {
   "year": 1964,
@@ -837,7 +1149,15 @@
   "lon": -81.51901,
   "word": "sycophant",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Cuyahoga Falls, Ohio",
+  "home_city": "Cuyahoga Falls",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 41.13394,
+  "home_lon": -81.48456,
+  "miles_to_venue": 281
  },
  {
   "year": 1965,
@@ -858,7 +1178,15 @@
   "lon": -95.99277,
   "word": "eczema",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Tulsa, Oklahoma",
+  "home_city": "Tulsa",
+  "home_region": "Oklahoma",
+  "home_state": "OK",
+  "home_census_region": "South",
+  "home_lat": 36.15398,
+  "home_lon": -95.99277,
+  "miles_to_venue": 1054
  },
  {
   "year": 1966,
@@ -879,7 +1207,15 @@
   "lon": -95.36327,
   "word": "ratoon",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Clear Creek, Texas",
+  "home_city": "Clear Creek",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": null,
+  "home_lon": null,
+  "miles_to_venue": null
  },
  {
   "year": 1967,
@@ -900,7 +1236,15 @@
   "lon": -95.94043,
   "word": "chihuahua",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Deshler, Nebraska",
+  "home_city": "Deshler",
+  "home_region": "Nebraska",
+  "home_state": "NE",
+  "home_census_region": "Midwest",
+  "home_lat": 40.13972222,
+  "home_lon": -97.72333333,
+  "miles_to_venue": 1103
  },
  {
   "year": 1968,
@@ -921,7 +1265,15 @@
   "lon": -95.67804,
   "word": "abalone",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Russell, Kansas",
+  "home_city": "Russell",
+  "home_region": "Kansas",
+  "home_state": "KS",
+  "home_census_region": "Midwest",
+  "home_lat": 38.89527,
+  "home_lon": -98.86103,
+  "miles_to_venue": 1171
  },
  {
   "year": 1969,
@@ -942,7 +1294,15 @@
   "lon": -96.80667,
   "word": "interlocutory",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Dallas, Texas",
+  "home_city": "Dallas",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 32.78306,
+  "home_lon": -96.80667,
+  "miles_to_venue": 1182
  },
  {
   "year": 1970,
@@ -963,7 +1323,15 @@
   "lon": -80.24422,
   "word": "croissant",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Mount Airy, North Carolina",
+  "home_city": "Mount Airy",
+  "home_region": "North Carolina",
+  "home_state": "NC",
+  "home_census_region": "South",
+  "home_lat": 36.4993,
+  "home_lon": -80.60729,
+  "miles_to_venue": 256
  },
  {
   "year": 1971,
@@ -984,7 +1352,15 @@
   "lon": -75.16379,
   "word": "shalloon",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Mullica Hill, New Jersey",
+  "home_city": "Mullica Hill",
+  "home_region": "New Jersey",
+  "home_state": "NJ",
+  "home_census_region": "Northeast",
+  "home_lat": 39.73928,
+  "home_lon": -75.22407,
+  "miles_to_venue": 113
  },
  {
   "year": 1972,
@@ -1005,7 +1381,15 @@
   "lon": -101.85517,
   "word": "macerate",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Lamesa, Texas",
+  "home_city": "Lamesa",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 32.7376,
+  "home_lon": -101.95099,
+  "miles_to_venue": 1454
  },
  {
   "year": 1973,
@@ -1026,7 +1410,15 @@
   "lon": -97.32085,
   "word": "vouchsafe",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Fort Worth, Texas",
+  "home_city": "Fort Worth",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 32.72541,
+  "home_lon": -97.32085,
+  "miles_to_venue": 1211
  },
  {
   "year": 1974,
@@ -1047,7 +1439,15 @@
   "lon": -86.80249,
   "word": "hydrophyte",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Gordo, Alabama",
+  "home_city": "Gordo",
+  "home_region": "Alabama",
+  "home_state": "AL",
+  "home_census_region": "South",
+  "home_lat": 33.32012,
+  "home_lon": -87.9028,
+  "miles_to_venue": 718
  },
  {
   "year": 1975,
@@ -1068,7 +1468,15 @@
   "lon": -66.10572,
   "word": "incisor",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "San Germán, Puerto Rico",
+  "home_city": "San Germán",
+  "home_region": "Puerto Rico",
+  "home_state": null,
+  "home_census_region": "Outside the 50 states",
+  "home_lat": 18.08163,
+  "home_lon": -67.0449,
+  "miles_to_venue": 1559
  },
  {
   "year": 1976,
@@ -1089,7 +1497,15 @@
   "lon": -76.14742,
   "word": "narcolepsy",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Nedrow, New York",
+  "home_city": "Nedrow",
+  "home_region": "New York",
+  "home_state": "NY",
+  "home_census_region": "Northeast",
+  "home_lat": 42.97507,
+  "home_lon": -76.14131,
+  "miles_to_venue": 285
  },
  {
   "year": 1977,
@@ -1110,7 +1526,15 @@
   "lon": -79.99589,
   "word": "cambist",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Glenshaw, Pennsylvania",
+  "home_city": "Glenshaw",
+  "home_region": "Pennsylvania",
+  "home_state": "PA",
+  "home_census_region": "Northeast",
+  "home_lat": 40.53285,
+  "home_lon": -79.96755,
+  "miles_to_venue": 192
  },
  {
   "year": 1978,
@@ -1131,7 +1555,15 @@
   "lon": -95.67804,
   "word": "deification",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Topeka, Kansas",
+  "home_city": "Topeka",
+  "home_region": "Kansas",
+  "home_state": "KS",
+  "home_census_region": "Midwest",
+  "home_lat": 39.04833,
+  "home_lon": -95.67804,
+  "miles_to_venue": 999
  },
  {
   "year": 1979,
@@ -1152,7 +1584,15 @@
   "lon": -104.9847,
   "word": "maculature",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Denver, Colorado",
+  "home_city": "Denver",
+  "home_region": "Colorado",
+  "home_state": "CO",
+  "home_census_region": "West",
+  "home_lat": 39.73915,
+  "home_lon": -104.9847,
+  "miles_to_venue": 1489
  },
  {
   "year": 1980,
@@ -1173,7 +1613,15 @@
   "lon": -104.9847,
   "word": "elucubrate",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Denver, Colorado",
+  "home_city": "Denver",
+  "home_region": "Colorado",
+  "home_state": "CO",
+  "home_census_region": "West",
+  "home_lat": 39.73915,
+  "home_lon": -104.9847,
+  "miles_to_venue": 1489
  },
  {
   "year": 1981,
@@ -1194,7 +1642,15 @@
   "lon": -106.48693,
   "word": "sarcophagus",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "El Paso, Texas",
+  "home_city": "El Paso",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 31.75872,
+  "home_lon": -106.48693,
+  "miles_to_venue": 1723
  },
  {
   "year": 1982,
@@ -1215,7 +1671,15 @@
   "lon": -104.9847,
   "word": "psoriasis",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Denver, Colorado",
+  "home_city": "Denver",
+  "home_region": "Colorado",
+  "home_state": "CO",
+  "home_census_region": "West",
+  "home_lat": 39.73915,
+  "home_lon": -104.9847,
+  "miles_to_venue": 1489
  },
  {
   "year": 1983,
@@ -1236,7 +1700,15 @@
   "lon": -106.48693,
   "word": "Purim",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Alamogordo, New Mexico",
+  "home_city": "Alamogordo",
+  "home_region": "New Mexico",
+  "home_state": "NM",
+  "home_census_region": "West",
+  "home_lat": 32.89953,
+  "home_lon": -105.96027,
+  "miles_to_venue": 1663
  },
  {
   "year": 1984,
@@ -1257,7 +1729,15 @@
   "lon": -77.5636,
   "word": "luge",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Sterling, Virginia",
+  "home_city": "Sterling",
+  "home_region": "Virginia",
+  "home_state": "VA",
+  "home_census_region": "South",
+  "home_lat": 39.00622,
+  "home_lon": -77.4286,
+  "miles_to_venue": 22
  },
  {
   "year": 1985,
@@ -1278,7 +1758,15 @@
   "lon": -87.65005,
   "word": "milieu",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Bolingbrook, Illinois",
+  "home_city": "Bolingbrook",
+  "home_region": "Illinois",
+  "home_state": "IL",
+  "home_census_region": "Midwest",
+  "home_lat": 41.69864,
+  "home_lon": -88.0684,
+  "miles_to_venue": 612
  },
  {
   "year": 1986,
@@ -1299,7 +1787,15 @@
   "lon": -76.88442,
   "word": "odontalgia",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Shiremanstown, Pennsylvania",
+  "home_city": "Shiremanstown",
+  "home_region": "Pennsylvania",
+  "home_state": "PA",
+  "home_census_region": "Northeast",
+  "home_lat": 40.22342,
+  "home_lon": -76.95359,
+  "miles_to_venue": 91
  },
  {
   "year": 1987,
@@ -1320,7 +1816,15 @@
   "lon": -79.99589,
   "word": "staphylococci",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Bethel Park, Pennsylvania",
+  "home_city": "Bethel Park",
+  "home_region": "Pennsylvania",
+  "home_state": "PA",
+  "home_census_region": "Northeast",
+  "home_lat": 40.32757,
+  "home_lon": -80.0395,
+  "miles_to_venue": 188
  },
  {
   "year": 1988,
@@ -1341,7 +1845,15 @@
   "lon": -121.4944,
   "word": "elegiacal",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Carmichael, California",
+  "home_city": "Carmichael",
+  "home_region": "California",
+  "home_state": "CA",
+  "home_census_region": "West",
+  "home_lat": 38.61713,
+  "home_lon": -121.32828,
+  "miles_to_venue": 2362
  },
  {
   "year": 1989,
@@ -1362,7 +1874,15 @@
   "lon": -104.9847,
   "word": "spoliator",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Littleton, Colorado",
+  "home_city": "Littleton",
+  "home_region": "Colorado",
+  "home_state": "CO",
+  "home_census_region": "West",
+  "home_lat": 39.61332,
+  "home_lon": -105.01665,
+  "miles_to_venue": 1492
  },
  {
   "year": 1990,
@@ -1383,7 +1903,15 @@
   "lon": -122.33207,
   "word": "fibranne",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Seattle, Washington",
+  "home_city": "Seattle",
+  "home_region": "Washington",
+  "home_state": "WA",
+  "home_census_region": "West",
+  "home_lat": 47.60621,
+  "home_lon": -122.33207,
+  "miles_to_venue": 2322
  },
  {
   "year": 1991,
@@ -1404,7 +1932,15 @@
   "lon": -88.76232,
   "word": "antipyretic",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Clintonville, Wisconsin",
+  "home_city": "Clintonville",
+  "home_region": "Wisconsin",
+  "home_state": "WI",
+  "home_census_region": "Midwest",
+  "home_lat": 44.62053,
+  "home_lon": -88.76232,
+  "miles_to_venue": 721
  },
  {
   "year": 1992,
@@ -1425,7 +1961,15 @@
   "lon": -77.46026,
   "word": "lyceum",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Richmond, Virginia",
+  "home_city": "Richmond",
+  "home_region": "Virginia",
+  "home_state": "VA",
+  "home_census_region": "South",
+  "home_lat": 37.55376,
+  "home_lon": -77.46026,
+  "miles_to_venue": 96
  },
  {
   "year": 1993,
@@ -1446,7 +1990,15 @@
   "lon": -90.04898,
   "word": "kamikaze",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Arlington, Tennessee",
+  "home_city": "Arlington",
+  "home_region": "Tennessee",
+  "home_state": "TN",
+  "home_census_region": "South",
+  "home_lat": 35.2962,
+  "home_lon": -89.66147,
+  "miles_to_venue": 738
  },
  {
   "year": 1994,
@@ -1467,7 +2019,15 @@
   "lon": -83.92074,
   "word": "antediluvian",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Oliver Springs, Tennessee",
+  "home_city": "Oliver Springs",
+  "home_region": "Tennessee",
+  "home_state": "TN",
+  "home_census_region": "South",
+  "home_lat": 36.04452,
+  "home_lon": -84.34437,
+  "miles_to_venue": 447
  },
  {
   "year": 1995,
@@ -1488,7 +2048,15 @@
   "lon": -90.04898,
   "word": "xanthosis",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Wynne, Arkansas",
+  "home_city": "Wynne",
+  "home_region": "Arkansas",
+  "home_state": "AR",
+  "home_census_region": "South",
+  "home_lat": 35.22453,
+  "home_lon": -90.78678,
+  "miles_to_venue": 799
  },
  {
   "year": 1996,
@@ -1509,7 +2077,15 @@
   "lon": -80.05337,
   "word": "vivisepulture",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "West Palm Beach, Florida",
+  "home_city": "West Palm Beach",
+  "home_region": "Florida",
+  "home_state": "FL",
+  "home_census_region": "South",
+  "home_lat": 26.71534,
+  "home_lon": -80.05337,
+  "miles_to_venue": 860
  },
  {
   "year": 1997,
@@ -1530,7 +2106,15 @@
   "lon": -74.00597,
   "word": "euonym",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Brooklyn, New York",
+  "home_city": "Brooklyn",
+  "home_region": "New York",
+  "home_state": "NY",
+  "home_census_region": "Northeast",
+  "home_lat": 40.6501,
+  "home_lon": -73.94958,
+  "miles_to_venue": 203
  },
  {
   "year": 1998,
@@ -1551,7 +2135,15 @@
   "lon": -76.79358,
   "word": "chiaroscurist",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Kingston, Jamaica",
+  "home_city": "Kingston",
+  "home_region": "Jamaica",
+  "home_state": null,
+  "home_census_region": "Outside the 50 states",
+  "home_lat": 17.99702,
+  "home_lon": -76.79358,
+  "miles_to_venue": 1444
  },
  {
   "year": 1999,
@@ -1572,7 +2164,15 @@
   "lon": -82.45843,
   "word": "logorrhea",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Tampa, Florida",
+  "home_city": "Tampa",
+  "home_region": "Florida",
+  "home_state": "FL",
+  "home_census_region": "South",
+  "home_lat": 27.94752,
+  "home_lon": -82.45843,
+  "miles_to_venue": 819
  },
  {
   "year": 2000,
@@ -1593,7 +2193,15 @@
   "lon": -90.19789,
   "word": "demarche",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Maryland Heights, Missouri",
+  "home_city": "Maryland Heights",
+  "home_region": "Missouri",
+  "home_state": "MO",
+  "home_census_region": "Midwest",
+  "home_lat": 38.71311,
+  "home_lon": -90.42984,
+  "miles_to_venue": 721
  },
  {
   "year": 2001,
@@ -1614,7 +2222,15 @@
   "lon": -93.71025,
   "word": "succedaneum",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Shakopee, Minnesota",
+  "home_city": "Shakopee",
+  "home_region": "Minnesota",
+  "home_state": "MN",
+  "home_census_region": "Midwest",
+  "home_lat": 44.79802,
+  "home_lon": -93.5269,
+  "miles_to_venue": 940
  },
  {
   "year": 2002,
@@ -1635,7 +2251,15 @@
   "lon": -104.9847,
   "word": "prospicience",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Colorado Springs, Colorado",
+  "home_city": "Colorado Springs",
+  "home_region": "Colorado",
+  "home_state": "CO",
+  "home_census_region": "West",
+  "home_lat": 38.83388,
+  "home_lon": -104.82136,
+  "miles_to_venue": 1489
  },
  {
   "year": 2003,
@@ -1656,7 +2280,15 @@
   "lon": -96.80667,
   "word": "pococurante",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Dallas, Texas",
+  "home_city": "Dallas",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 32.78306,
+  "home_lon": -96.80667,
+  "miles_to_venue": 1183
  },
  {
   "year": 2004,
@@ -1677,7 +2309,15 @@
   "lon": -86.25001,
   "word": "autochthonous",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "South Bend, Indiana",
+  "home_city": "South Bend",
+  "home_region": "Indiana",
+  "home_state": "IN",
+  "home_census_region": "Midwest",
+  "home_lat": 41.68338,
+  "home_lon": -86.25001,
+  "miles_to_venue": 522
  },
  {
   "year": 2005,
@@ -1698,7 +2338,15 @@
   "lon": -117.16472,
   "word": "appoggiatura",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Poway, California",
+  "home_city": "Poway",
+  "home_region": "California",
+  "home_state": "CA",
+  "home_census_region": "West",
+  "home_lat": 32.96282,
+  "home_lon": -117.03586,
+  "miles_to_venue": 2257
  },
  {
   "year": 2006,
@@ -1719,7 +2367,15 @@
   "lon": -74.02819,
   "word": "Ursprache",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Spring Lake, New Jersey",
+  "home_city": "Spring Lake",
+  "home_region": "New Jersey",
+  "home_state": "NJ",
+  "home_census_region": "Northeast",
+  "home_lat": 40.15345,
+  "home_lon": -74.02819,
+  "miles_to_venue": 182
  },
  {
   "year": 2007,
@@ -1740,7 +2396,15 @@
   "lon": -122.06496,
   "word": "serrefine",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Danville, California",
+  "home_city": "Danville",
+  "home_region": "California",
+  "home_state": "CA",
+  "home_census_region": "West",
+  "home_lat": 37.82159,
+  "home_lon": -121.99996,
+  "miles_to_venue": 2413
  },
  {
   "year": 2008,
@@ -1761,7 +2425,15 @@
   "lon": -86.90807,
   "word": "guerdon",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "West Lafayette, Indiana",
+  "home_city": "West Lafayette",
+  "home_region": "Indiana",
+  "home_state": "IN",
+  "home_census_region": "Midwest",
+  "home_lat": 40.42587,
+  "home_lon": -86.90807,
+  "miles_to_venue": 536
  },
  {
   "year": 2009,
@@ -1782,7 +2454,15 @@
   "lon": -94.81913,
   "word": "Laodicean",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Olathe, Kansas",
+  "home_city": "Olathe",
+  "home_region": "Kansas",
+  "home_state": "KS",
+  "home_census_region": "Midwest",
+  "home_lat": 38.8814,
+  "home_lon": -94.81913,
+  "miles_to_venue": 955
  },
  {
   "year": 2010,
@@ -1803,7 +2483,15 @@
   "lon": -81.69541,
   "word": "stromuhr",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "North Royalton, Ohio",
+  "home_city": "North Royalton",
+  "home_region": "Ohio",
+  "home_state": "OH",
+  "home_census_region": "Midwest",
+  "home_lat": 41.31366,
+  "home_lon": -81.72457,
+  "miles_to_venue": 299
  },
  {
   "year": 2011,
@@ -1824,7 +2512,15 @@
   "lon": -75.88131,
   "word": "cymotrichous",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "South Abington Township, Pennsylvania",
+  "home_city": "South Abington Township",
+  "home_region": "Pennsylvania",
+  "home_state": "PA",
+  "home_census_region": "Northeast",
+  "home_lat": 41.51666667,
+  "home_lon": -75.66638889,
+  "miles_to_venue": 202
  },
  {
   "year": 2012,
@@ -1845,7 +2541,15 @@
   "lon": -117.16472,
   "word": "guetapens",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "San Diego, California",
+  "home_city": "San Diego",
+  "home_region": "California",
+  "home_state": "CA",
+  "home_census_region": "West",
+  "home_lat": 32.71571,
+  "home_lon": -117.16472,
+  "miles_to_venue": 2271
  },
  {
   "year": 2013,
@@ -1866,7 +2570,15 @@
   "lon": -74.00597,
   "word": "knaidel",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Bayside, New York",
+  "home_city": "Bayside",
+  "home_region": "New York",
+  "home_state": "NY",
+  "home_census_region": "Northeast",
+  "home_lat": 40.76844,
+  "home_lon": -73.77708,
+  "miles_to_venue": 220
  },
  {
   "year": 2014,
@@ -1887,7 +2599,15 @@
   "lon": -77.05469,
   "word": "stichomythia",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Painted Post, New York",
+  "home_city": "Painted Post",
+  "home_region": "New York",
+  "home_state": "NY",
+  "home_census_region": "Northeast",
+  "home_lat": 42.16202,
+  "home_lon": -77.09414,
+  "miles_to_venue": 234
  },
  {
   "year": 2014,
@@ -1908,7 +2628,15 @@
   "lon": -97.32085,
   "word": "feuilleton",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Fort Worth, Texas",
+  "home_city": "Fort Worth",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 32.72541,
+  "home_lon": -97.32085,
+  "miles_to_venue": 1210
  },
  {
   "year": 2015,
@@ -1929,7 +2657,15 @@
   "lon": -94.81913,
   "word": "nunatak",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Olathe, Kansas",
+  "home_city": "Olathe",
+  "home_region": "Kansas",
+  "home_state": "KS",
+  "home_census_region": "Midwest",
+  "home_lat": 38.8814,
+  "home_lon": -94.81913,
+  "miles_to_venue": 957
  },
  {
   "year": 2015,
@@ -1950,7 +2686,15 @@
   "lon": -90.19789,
   "word": "scherenschnitte",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Chesterfield, Missouri",
+  "home_city": "Chesterfield",
+  "home_region": "Missouri",
+  "home_state": "MO",
+  "home_census_region": "Midwest",
+  "home_lat": 38.66311,
+  "home_lon": -90.57707,
+  "miles_to_venue": 730
  },
  {
   "year": 2016,
@@ -1971,7 +2715,15 @@
   "lon": -77.05469,
   "word": "Feldenkrais",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Painted Post, New York",
+  "home_city": "Painted Post",
+  "home_region": "New York",
+  "home_state": "NY",
+  "home_census_region": "Northeast",
+  "home_lat": 42.16202,
+  "home_lon": -77.09414,
+  "miles_to_venue": 234
  },
  {
   "year": 2016,
@@ -1992,7 +2744,15 @@
   "lon": -97.74306,
   "word": "gesellschaft",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Austin, Texas",
+  "home_city": "Austin",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 30.26715,
+  "home_lon": -97.74306,
+  "miles_to_venue": 1314
  },
  {
   "year": 2017,
@@ -2013,7 +2773,15 @@
   "lon": -119.77237,
   "word": "marocain",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Fresno, California",
+  "home_city": "Fresno",
+  "home_region": "California",
+  "home_state": "CA",
+  "home_census_region": "West",
+  "home_lat": 36.74773,
+  "home_lon": -119.77237,
+  "miles_to_venue": 2318
  },
  {
   "year": 2018,
@@ -2034,7 +2802,15 @@
   "lon": -96.61527,
   "word": "koinonia",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "McKinney, Texas",
+  "home_city": "McKinney",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 33.19762,
+  "home_lon": -96.61527,
+  "miles_to_venue": 1159
  },
  {
   "year": 2019,
@@ -2055,7 +2831,15 @@
   "lon": -121.89496,
   "word": "auslaut",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "San Jose, California",
+  "home_city": "San Jose",
+  "home_region": "California",
+  "home_state": "CA",
+  "home_census_region": "West",
+  "home_lat": 37.33939,
+  "home_lon": -121.89496,
+  "miles_to_venue": 2419
  },
  {
   "year": 2019,
@@ -2076,7 +2860,15 @@
   "lon": -86.58594,
   "word": "erysipelas",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Huntsville, Alabama",
+  "home_city": "Huntsville",
+  "home_region": "Alabama",
+  "home_state": "AL",
+  "home_census_region": "South",
+  "home_lat": 34.7304,
+  "home_lon": -86.58594,
+  "miles_to_venue": 599
  },
  {
   "year": 2019,
@@ -2093,11 +2885,19 @@
   "state": "MD",
   "census_region": "South",
   "sponsor_type": "library/school",
-  "lat": 39.2052,
-  "lon": -76.951,
+  "lat": 39.20638889,
+  "lon": -76.94305556,
   "word": "bougainvillea",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Clarksville, Maryland",
+  "home_city": "Clarksville",
+  "home_region": "Maryland",
+  "home_state": "MD",
+  "home_census_region": "South",
+  "home_lat": 39.20638889,
+  "home_lon": -76.94305556,
+  "miles_to_venue": 30
  },
  {
   "year": 2019,
@@ -2118,7 +2918,15 @@
   "lon": -75.03073,
   "word": "aiguillette",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Cherry Hill, New Jersey",
+  "home_city": "Cherry Hill",
+  "home_region": "New Jersey",
+  "home_state": "NJ",
+  "home_census_region": "Northeast",
+  "home_lat": 39.93484,
+  "home_lon": -75.03073,
+  "miles_to_venue": 133
  },
  {
   "year": 2019,
@@ -2139,7 +2947,15 @@
   "lon": -96.80667,
   "word": "pendeloque",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Dallas, Texas",
+  "home_city": "Dallas",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 32.78306,
+  "home_lon": -96.80667,
+  "miles_to_venue": 1181
  },
  {
   "year": 2019,
@@ -2160,7 +2976,15 @@
   "lon": -97.09696,
   "word": "palama",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Flower Mound, Texas",
+  "home_city": "Flower Mound",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 33.01457,
+  "home_lon": -97.09696,
+  "miles_to_venue": 1189
  },
  {
   "year": 2019,
@@ -2181,7 +3005,15 @@
   "lon": -74.77044,
   "word": "cernuous",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Whitehouse Station, New Jersey",
+  "home_city": "Whitehouse Station",
+  "home_region": "New Jersey",
+  "home_state": "NJ",
+  "home_census_region": "Northeast",
+  "home_lat": 40.61538,
+  "home_lon": -74.77044,
+  "miles_to_venue": 174
  },
  {
   "year": 2019,
@@ -2202,7 +3034,15 @@
   "lon": -96.94889,
   "word": "odylic",
   "joint": true,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Dallas, Texas",
+  "home_city": "Dallas",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 32.78306,
+  "home_lon": -96.80667,
+  "miles_to_venue": 1181
  },
  {
   "year": 2021,
@@ -2223,7 +3063,15 @@
   "lon": -90.07507,
   "word": "murraya",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "New Orleans, Louisiana",
+  "home_city": "New Orleans",
+  "home_region": "Louisiana",
+  "home_state": "LA",
+  "home_census_region": "South",
+  "home_lat": 29.95465,
+  "home_lon": -90.07507,
+  "miles_to_venue": 526
  },
  {
   "year": 2022,
@@ -2244,7 +3092,15 @@
   "lon": -98.49363,
   "word": "moorhen",
   "joint": false,
-  "spell_off": true
+  "spell_off": true,
+  "hometown": "San Antonio, Texas",
+  "home_city": "San Antonio",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 29.42412,
+  "home_lon": -98.49363,
+  "miles_to_venue": 1384
  },
  {
   "year": 2023,
@@ -2265,7 +3121,15 @@
   "lon": -82.78842,
   "word": "psammophile",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Largo, Florida",
+  "home_city": "Largo",
+  "home_region": "Florida",
+  "home_state": "FL",
+  "home_census_region": "South",
+  "home_lat": 27.90979,
+  "home_lon": -82.78842,
+  "miles_to_venue": 821
  },
  {
   "year": 2024,
@@ -2286,7 +3150,15 @@
   "lon": -82.67927,
   "word": "abseil",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Tampa, Florida",
+  "home_city": "Tampa",
+  "home_region": "Florida",
+  "home_state": "FL",
+  "home_census_region": "South",
+  "home_lat": 27.94752,
+  "home_lon": -82.45843,
+  "miles_to_venue": 811
  },
  {
   "year": 2025,
@@ -2307,7 +3179,15 @@
   "lon": -96.67055,
   "word": "éclaircissement",
   "joint": false,
-  "spell_off": false
+  "spell_off": false,
+  "hometown": "Dallas, Texas",
+  "home_city": "Dallas",
+  "home_region": "Texas",
+  "home_state": "TX",
+  "home_census_region": "South",
+  "home_lat": 32.78306,
+  "home_lon": -96.80667,
+  "miles_to_venue": 1181
  },
  {
   "year": 2026,
@@ -2328,6 +3208,14 @@
   "lon": -117.59311,
   "word": "bromocriptine",
   "joint": false,
-  "spell_off": true
+  "spell_off": true,
+  "hometown": "Rancho Cucamonga, California",
+  "home_city": "Rancho Cucamonga",
+  "home_region": "California",
+  "home_state": "CA",
+  "home_census_region": "West",
+  "home_lat": 34.1064,
+  "home_lon": -117.59311,
+  "miles_to_venue": 2258
  }
 ]

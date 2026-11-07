@@ -9,6 +9,11 @@ const load = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/processed',
 const champions = load('champions.json');
 const words = load('words.json');
 const years = load('years.json');
+const bees = load('bees.json');
+const alumniRows = load('alumni.json');
+const lettersRows = load('letters.json');
+// Region and map use the champion's hometown (official year pages), not the sponsor's city.
+const home = champions.map((c) => ({ ...c, census_region: c.home_census_region, state: c.home_state, city: c.home_city, region: c.home_region, lat: c.home_lat, lon: c.home_lon }));
 
 const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
 const median = (a) => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
@@ -41,15 +46,15 @@ const length = {
   shortest_letters: shortestLen,
 };
 
-// ---- 2. sponsor region by decade -----------------------------------------
+// ---- 2. hometown region by decade -----------------------------------------
 const decades = [...new Set(champions.map((c) => c.decade))].sort();
 const REGIONS = ['Northeast', 'Midwest', 'South', 'West', 'Outside the 50 states'];
 const regionByDecade = decades.flatMap((d) => {
-  const cs = champions.filter((c) => c.decade === d);
+  const cs = home.filter((c) => c.decade === d);
   return REGIONS.map((r) => ({ decade: d, region: r, count: cs.filter((c) => c.census_region === r).length, share: pct(cs.filter((c) => c.census_region === r).length, cs.length) }));
 });
-const regionTotals = Object.fromEntries(REGIONS.map((r) => [r, champions.filter((c) => c.census_region === r).length]));
-const early = champions.filter((c) => c.year < 1960), recent = champions.filter((c) => c.year >= 2000);
+const regionTotals = Object.fromEntries(REGIONS.map((r) => [r, home.filter((c) => c.census_region === r).length]));
+const early = home.filter((c) => c.year < 1960), recent = home.filter((c) => c.year >= 2000);
 const region = {
   totals: regionTotals,
   midwest_share_pre1960: pct(early.filter((c) => c.census_region === 'Midwest').length, early.length),
@@ -74,17 +79,20 @@ const age = {
 };
 
 // ---- 4. geography --------------------------------------------------------
-const byState = groupBy(champions.filter((c) => c.state), (c) => c.state);
+const byState = groupBy(home.filter((c) => c.state), (c) => c.state);
 const stateRank = Object.entries(byState).map(([s, cs]) => ({ state: s, count: cs.length })).sort((a, b) => b.count - a.count);
-const byCity = groupBy(champions, (c) => `${c.city}, ${c.state ?? c.region}`);
-const cityRank = Object.entries(byCity).map(([k, cs]) => ({ place: k, count: cs.length, lat: cs[0].lat, lon: cs[0].lon, years: cs.map((c) => c.year) })).sort((a, b) => b.count - a.count);
+const byCity = groupBy(home.filter((c) => c.lat != null), (c) => `${c.city}, ${c.state ?? c.region}`);
+const cityRank = Object.entries(byCity).map(([k, cs]) => ({ place: k, count: cs.length, lat: cs[0].lat, lon: cs[0].lon, years: cs.map((c) => c.year), names: cs.map((c) => c.name) })).sort((a, b) => b.count - a.count);
 const geography = {
   states_with_champion: stateRank.length,
   top_states: stateRank.slice(0, 5),
   top_cities: cityRank.slice(0, 5),
-  denver_last: Math.max(...(byCity['Denver, CO'] ?? []).map((c) => c.year)),
-  outside_us_states: champions.filter((c) => !c.state).map(({ name, year, city, region }) => ({ name, year, place: `${city}, ${region}` })),
+  unmapped: home.filter((c) => c.lat == null).map(({ name, year, hometown }) => ({ name, year, hometown })),
+  points: home.filter((c) => c.lat != null).map(({ name, year, hometown, state, lat, lon, word, miles_to_venue }) => ({ name, year, hometown, state, lat, lon, word, miles_to_venue })),
+  farthest: [...home].filter((c) => c.miles_to_venue != null).sort((a, b) => b.miles_to_venue - a.miles_to_venue).slice(0, 3).map(({ name, year, hometown, miles_to_venue }) => ({ name, year, hometown, miles_to_venue })),
+  outside_us_states: home.filter((c) => !c.state).map(({ name, year, city, region }) => ({ name, year, place: `${city}, ${region}` })),
   cities: cityRank,
+  venues_outside_dc_area: bees.filter((b) => !['Washington, D.C.', 'National Harbor, Maryland'].includes(b.venue_city)).map(({ year, venue, venue_city }) => ({ year, venue, city: venue_city })),
 };
 
 // ---- 5. rarity (wordfreq Zipf) ----------------------------------------------
@@ -118,6 +126,62 @@ const newspapers = {
   types_recent: Object.entries(groupBy(champions.filter((c) => c.year > lastNews.year), (c) => c.sponsor_type)).map(([t, cs]) => ({ type: t, count: cs.length })).sort((a, b) => b.count - a.count),
 };
 
+// ---- 7. prize money in real dollars ------------------------------------------
+const base = bees[0].cpi_base_year;
+const byReal = [...bees].sort((a, b) => b.prize_real - a.prize_real);
+const lowReal = [...bees].sort((a, b) => a.prize_real - b.prize_real)[0];
+const p1926 = bees.find((b) => b.year === 1926);
+const firstAbove = bees.find((b) => b.prize_real > p1926.prize_real && b.year > 1933); // first time after the Depression cut
+const latestBee = bees.at(-1);
+const prize = {
+  cpi_base_year: base,
+  first: { year: bees[0].year, usd: bees[0].prize_usd, real: bees[0].prize_real, text: bees[0].prize_text },
+  latest: { year: latestBee.year, usd: latestBee.prize_usd, real: latestBee.prize_real },
+  peak_real: { year: byReal[0].year, usd: byReal[0].prize_usd, real: byReal[0].prize_real },
+  low_real: { year: lowReal.year, usd: lowReal.prize_usd, real: lowReal.prize_real },
+  y1926: { usd: p1926.prize_usd, real: p1926.prize_real },
+  first_year_above_1926_real: firstAbove ? { year: firstAbove.year, usd: firstAbove.prize_usd, real: firstAbove.prize_real } : null,
+  depression_cut: (() => { const b = bees.find((x, i) => i > 0 && x.prize_usd < bees[i - 1].prize_usd); return b ? { year: b.year, from: bees[bees.indexOf(b) - 1].prize_usd, to: b.prize_usd } : null; })(),
+  latest_vs_1926_real: round(latestBee.prize_real / p1926.prize_real, 1),
+  series: bees.map(({ year, prize_usd, prize_real, prize_text }) => ({ year, prize_usd, prize_real, prize_text })),
+};
+
+// ---- 8. field size --------------------------------------------------------------
+const peakField = [...bees].sort((a, b) => b.spellers - a.spellers)[0];
+const field = {
+  first: { year: bees[0].year, spellers: bees[0].spellers },
+  peak: { year: peakField.year, spellers: peakField.spellers },
+  latest: { year: latestBee.year, spellers: latestBee.spellers },
+  first_100: bees.find((b) => b.spellers >= 100)?.year,
+  first_200: bees.find((b) => b.spellers >= 200)?.year,
+  y2017: bees.find((b) => b.year === 2017)?.spellers,
+  y2018: bees.find((b) => b.year === 2018)?.spellers,
+  y2021: bees.find((b) => b.year === 2021)?.spellers,
+  total_appearances: bees.reduce((s, b) => s + b.spellers, 0),
+  series: bees.map(({ year, spellers }) => ({ year, spellers })),
+};
+
+// ---- 9. letter fingerprint ------------------------------------------------------
+const lettersSorted = [...lettersRows].sort((a, b) => b.ratio - a.ratio);
+const letters = {
+  over: lettersSorted.filter((l) => l.winning_count >= 10).slice(0, 3).map(({ letter, ratio, winning_count }) => ({ letter, ratio, count: winning_count })),
+  under: lettersSorted.filter((l) => l.winning_count >= 10).slice(-3).map(({ letter, ratio, winning_count }) => ({ letter, ratio, count: winning_count })),
+  never: lettersRows.filter((l) => l.winning_count === 0).map((l) => l.letter),
+  total_letters: lettersRows.reduce((s, l) => s + l.winning_count, 0),
+  rows: lettersRows,
+};
+
+// ---- 10. champions who came back ------------------------------------------------
+const bailly = alumniRows.find((a) => a.roles.some((r) => r.role === 'pronouncer'));
+const alumni = {
+  count: alumniRows.length,
+  total_role_years: alumniRows.reduce((s, a) => s + a.roles.length, 0),
+  pronouncer: bailly ? { name: bailly.name, champion_year: bailly.champion_year, first: bailly.roles[0].year, last: bailly.roles.at(-1).year, bees: bailly.roles.length } : null,
+  latest_panel: (() => { const ys = latestBee.year; return alumniRows.filter((a) => a.roles.some((r) => r.year === ys)).map((a) => a.name); })(),
+  first_return: [...alumniRows].sort((a, b) => a.roles[0].year - b.roles[0].year)[0],
+  people: alumniRows.map((a) => ({ name: a.name, champion_year: a.champion_year, word: a.word, roles: a.roles })),
+};
+
 // ---- headline facts -------------------------------------------------------
 const headline = {
   first_year: first, latest_year: latest,
@@ -129,6 +193,6 @@ const headline = {
   latest_champion: champions.filter((c) => c.year === latest).map(({ name, word, age, city, region }) => ({ name, word, age, place: `${city}, ${region}` })),
 };
 
-const findings = { generated: new Date().toISOString().slice(0, 10), headline, length, region, age, geography, rarity, newspapers };
+const findings = { generated: new Date().toISOString().slice(0, 10), headline, length, region, age, geography, rarity, newspapers, prize, field, letters, alumni };
 writeJson(path.join(ROOT, 'data/findings.json'), findings);
-console.log(JSON.stringify({ headline, length: { ...length, fit: undefined }, region: { ...region, by_decade: undefined }, age, rarity, newspapers: { ...newspapers, by_decade: newspapers.by_decade }, top: geography.top_states, cities: geography.top_cities.map((c) => [c.place, c.count]) }, null, 1));
+console.log(JSON.stringify({ prize: { ...prize, series: undefined }, field: { ...field, series: undefined }, letters: { ...letters, rows: undefined }, alumni: { ...alumni, people: undefined, first_return: alumni.first_return.name }, geo: { ...geography, cities: undefined, points: undefined }, headline, length: { ...length, fit: undefined }, region: { ...region, by_decade: undefined }, age, rarity, newspapers: { ...newspapers, by_decade: newspapers.by_decade }, top: geography.top_states, cities: geography.top_cities.map((c) => [c.place, c.count]) }, null, 1));

@@ -59,6 +59,8 @@ const years = [...new Set(snapshot.map((r) => +r.year))];
 const fetchedYears = fetchedRows.map((c) => +c.find((x) => /^(19|20)\d\d$/.test(x)));
 const latest = Math.max(...years, ...fetchedYears.filter(Boolean));
 const official = [];
+const officialYears = [];
+const yearSnap = readTsv(path.join(ROOT, 'data/raw/official_years.tsv'));
 for (const y of years) {
   const html = await cached(`official_${y}.html`, `https://history.spellingbee.com/year/${y}/`);
   if (!html) continue;
@@ -66,6 +68,9 @@ for (const y of years) {
   // e.g. "Kim Calvin, age 13, sponsored by the Canton Repository, won the $500 prize by correctly spelling the word “dulcimer.”"
   const re = /([A-Z][\w.'’ -]+?), age (\d+),[^.]*?correctly spelling the word [“"]([^”"]+?)[.,]?[”"]/g;
   for (const m of text.matchAll(re)) official.push({ year: y, champion: m[1].trim(), age: +m[2], word: m[3] });
+  const spellers = text.match(/(\d+) spellers participated/)?.[1];
+  const prize = text.match(/won the (\$[\d,]+)/)?.[1];
+  if (spellers || prize) officialYears.push({ year: y, spellers: spellers ? +spellers : null, prize });
 }
 fs.writeFileSync(path.join(OUT, 'official_parsed.json'), JSON.stringify(official, null, 1));
 
@@ -79,6 +84,14 @@ const report = [
   `Official year pages parsed: ${official.length}`, '',
   '## Official words not matching the Wikipedia snapshot', '',
   ...official.filter((o) => !snapWords.has(`${o.year}|${o.word.toLowerCase()}`)).map((o) => `- ${o.year} ${o.champion}: “${o.word}”`),
+  '', '## Speller counts and prizes not matching data/raw/official_years.tsv', '',
+  ...officialYears.flatMap((o) => {
+    const s = yearSnap.find((r) => +r.year === o.year);
+    const out = [];
+    if (s && o.spellers && +s.spellers !== o.spellers) out.push(`- ${o.year} spellers: page ${o.spellers}, snapshot ${s.spellers}`);
+    if (s && o.prize && !s.prize.startsWith(o.prize)) out.push(`- ${o.year} prize: page ${o.prize}, snapshot ${s.prize}`);
+    return out;
+  }),
   '', '## Network log', '', ...(log.length ? log : ['- all requests OK or cached']),
 ];
 fs.writeFileSync(path.join(OUT, 'fetch-report.md'), report.join('\n') + '\n');
