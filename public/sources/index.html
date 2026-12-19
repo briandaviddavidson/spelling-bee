@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sources &amp; methods · Spelled to Victory</title>
+<meta name="description" content="Where the data in “Spelled to Victory” comes from, and how it was processed.">
+<style>
+:root{--bg:#faf9f6;--surface:#ffffff;--text:#1a1a1a;--muted:#6b6b6b;--rule:#e2dfd8;--accent:#b3263a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:820px;margin:0 auto;padding:20px 20px 64px}nav{font-size:14px;display:flex;gap:16px;flex-wrap:wrap}nav a{color:inherit;opacity:.8;text-decoration:none;font-weight:500}nav a:hover{opacity:1;text-decoration:underline}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:28px 0 4px}.sub{color:var(--muted);margin:0 0 28px}
+h2{font-size:22px;margin:40px 0 8px;padding-top:16px;border-top:1px solid var(--rule)}h3{font-size:17px;margin:24px 0 6px}
+a{color:var(--accent)}code{font-size:.9em;background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:0 4px;word-break:break-word}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:4px 20px 12px;margin:0 0 20px}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--rule)}
+li{margin:4px 0;overflow-wrap:anywhere}footer{margin-top:48px;font-size:13px;color:var(--muted)}
+</style></head><body><main>
+<nav aria-label="Navigation"><a id="back-story" href="../">&larr; Back to the story</a><a href="https://briandaviddavidson.com/">briandaviddavidson.com</a></nav>
+<h1>Sources &amp; methods</h1><p class="sub">Spelled to Victory</p>
+<section class="card"><p>First retrieved 2026-10-26; year pages, CPI, hometown and venue coordinates added 2026-11-06. There is no official Spelling Bee API.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What it provides</th>
+<th>URL</th>
+<th>Terms</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Wikipedia, <em>List of Scripps National Spelling Bee champions</em></td>
+<td>Backbone: edition, year, competition-ending word, champion, sponsor, sponsor location (111 rows, 1925–2026). Re-verified against the live page on 2026-11-06.</td>
+<td><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/List_of_Scripps_National_Spelling_Bee_champions">https://en.wikipedia.org/wiki/List_of_Scripps_National_Spelling_Bee_champions</a></td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td>Scripps National Spelling Bee history site, decade champion pages</td>
+<td>Champion age; independent cross-check of each word and sponsor (1925–2024)</td>
+<td><a target="_blank" rel="noopener" href="https://history.spellingbee.com/1920s-champions/">https://history.spellingbee.com/1920s-champions/</a> … /2020s-champions/</td>
+<td>© E.W. Scripps; facts used, no text, logos or images reproduced</td>
+</tr>
+<tr>
+<td>Same site, per-year pages (all 98 Bees)</td>
+<td>Number of spellers, champion&#39;s prize, venue, pronouncers, judges, champion&#39;s hometown (data/raw/official_years.tsv); tie-breaker for word disagreements</td>
+<td><a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/YYYY/">https://history.spellingbee.com/year/YYYY/</a></td>
+<td>as above</td>
+</tr>
+<tr>
+<td>Wikipedia, <em>Scripps National Spelling Bee</em></td>
+<td>Cancelled years (1943–45, 2020), 2021 format change, spell-off rules</td>
+<td><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Scripps_National_Spelling_Bee">https://en.wikipedia.org/wiki/Scripps_National_Spelling_Bee</a></td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td>News coverage (2025, 2026)</td>
+<td>Ages of Faizan Zaki (13) and Shrey Parikh (14); 2026 spell-off</td>
+<td><a target="_blank" rel="noopener" href="https://www.mvariety.com/?p=12469">https://www.mvariety.com/?p=12469</a> · <a target="_blank" rel="noopener" href="https://www.wbtv.com/2026/05/29/14-year-old-boy-battles-nerves-dominates-spell-off-win-national-spelling-bee/">https://www.wbtv.com/2026/05/29/14-year-old-boy-battles-nerves-dominates-spell-off-win-national-spelling-bee/</a></td>
+<td>facts only</td>
+</tr>
+<tr>
+<td>Federal Reserve Bank of Minneapolis, <em>Consumer Price Index, 1913–</em></td>
+<td>CPI-U annual averages for inflation adjustment (data/raw/cpi_u_annual.tsv); latest year marked as an estimate and not used as the base</td>
+<td><a target="_blank" rel="noopener" href="https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-">https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-</a></td>
+<td>public data (BLS CPI-U)</td>
+</tr>
+<tr>
+<td><code>wordfreq</code> (Python, offline)</td>
+<td>Modern English word frequency (Zipf scale); 50,000-word vocabulary for the letter baseline</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/rspeer/wordfreq">https://github.com/rspeer/wordfreq</a></td>
+<td>Apache 2.0 code; CC BY-SA 4.0 data</td>
+</tr>
+<tr>
+<td><code>ety</code> / Etymological Wordnet (offline)</td>
+<td>Language of origin, where known</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/jmsv/ety-python">https://github.com/jmsv/ety-python</a></td>
+<td>MIT; data CC BY-SA 3.0 (de Melo 2014)</td>
+</tr>
+<tr>
+<td>Wiktionary</td>
+<td>Hand-checked etymology overrides (data/raw/etymology_overrides.tsv); meanings for smaragdine, esquamulose, ratoon</td>
+<td><a target="_blank" rel="noopener" href="https://en.wiktionary.org">https://en.wiktionary.org</a></td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td>Open English WordNet 2024 (offline, via the <code>wn</code> package)</td>
+<td>Word meanings for 70 of the 108 game definitions (paraphrased)</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/globalwordnet/english-wordnet">https://github.com/globalwordnet/english-wordnet</a></td>
+<td>CC BY 4.0</td>
+</tr>
+<tr>
+<td>Merriam-Webster</td>
+<td>Meanings checked for 35 rare words not in WordNet; definitions paraphrased, no text copied</td>
+<td><a target="_blank" rel="noopener" href="https://www.merriam-webster.com">https://www.merriam-webster.com</a></td>
+<td>facts only</td>
+</tr>
+<tr>
+<td>Original writing</td>
+<td>All 108 example sentences in data/raw/word_notes.tsv were written for this site</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>all-the-cities</code> (GeoNames, offline)</td>
+<td>Coordinates for most hometowns and sponsor cities</td>
+<td><a target="_blank" rel="noopener" href="https://www.npmjs.com/package/all-the-cities">https://www.npmjs.com/package/all-the-cities</a></td>
+<td>MIT; GeoNames CC BY 4.0</td>
+</tr>
+<tr>
+<td>Wikipedia coordinates (MediaWiki API)</td>
+<td>Small-town hometowns missing from GeoNames (data/raw/hometown_coords.tsv) and venue locations (data/raw/venues.tsv)</td>
+<td><a target="_blank" rel="noopener" href="https://en.wikipedia.org/w/api.php">https://en.wikipedia.org/w/api.php</a></td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td>Historical Marker Database</td>
+<td>Approximate location of the National Press Club auditorium (1941–51)</td>
+<td><a target="_blank" rel="noopener" href="https://www.hmdb.org/m.asp?m=6586">https://www.hmdb.org/m.asp?m=6586</a></td>
+<td>facts only</td>
+</tr>
+<tr>
+<td><code>us-atlas</code></td>
+<td>U.S. state boundaries</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/topojson/us-atlas">https://github.com/topojson/us-atlas</a></td>
+<td>ISC; Census Bureau cartographic boundaries</td>
+</tr>
+</tbody></table></div>
+<h2>How the snapshots were made</h2>
+<p>The cloud build environment, and the sandbox on the linked Mac, could not reach
+spellingbee.com, so <code>data/raw/official_champions.tsv</code> and
+<code>data/raw/official_years.tsv</code> were extracted page by page with a web-reading tool and
+reconciled field by field (see <code>data/quality-report.md</code>). Wikipedia was reachable
+from the Mac, so the champions snapshot and the small-town and venue coordinates were
+pulled from its API directly.</p>
+<p><code>npm run fetch-data</code> downloads both sources, caches the responses in
+<code>data/raw/http/</code>, and writes <code>fetch-report.md</code> listing any differences from the
+snapshots (words, speller counts, prizes) and any new Bee year. It never overwrites
+the snapshots.</p>
+</section>
+<h2>How the data was checked and processed</h2><p>Every problem the build ran into is logged here rather than dropped silently.</p><section class="card"><p>Generated 2026-11-07 from data/raw/*.tsv. 111 champion rows, 108 words.</p>
+<h2>Source disagreements (Wikipedia vs. official history site)</h2>
+<ul>
+<li>1931 Ward Randall: Wikipedia “foulard” vs official “fracas”</li>
+<li>1949 Kim Calvin: Wikipedia “onerous” vs official “dulcimer”</li>
+<li>2015 Vanya Shivashankar: Wikipedia “scherenschnitte” vs official “nunatak”</li>
+<li>2015 Gokul Venkatachalam: Wikipedia “nunatak” vs official “scherenschnitte”</li>
+</ul>
+<h2>Resolutions applied (data/raw/resolutions.tsv)</h2>
+<ul>
+<li>1931 Ward Randall: word → “fracas”. Wikipedia lists &quot;foulard&quot;; the Bee&#39;s official 1931 page says Randall won by spelling &quot;fracas&quot;. (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/1931/">https://history.spellingbee.com/year/1931/</a>)</li>
+<li>1949 Kim Calvin: word → “dulcimer”. Wikipedia lists &quot;onerous&quot;; the Bee&#39;s official 1949 page says Calvin won by spelling &quot;dulcimer&quot;. (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/1949/">https://history.spellingbee.com/year/1949/</a>)</li>
+<li>2001 Sean Conley: city → “Aitkin”. Wikipedia spells the town &quot;Aitken&quot;; the sponsor (Aitkin Independent Age) and GeoNames both use &quot;Aitkin&quot;, Minnesota. (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/2000s-champions/">https://history.spellingbee.com/2000s-champions/</a>)</li>
+<li>2015 Vanya Shivashankar: word → “nunatak”. Wikipedia pairs Vanya Shivashankar with &quot;scherenschnitte&quot;; the official 2015 page credits her with &quot;nunatak&quot;. (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/2015/">https://history.spellingbee.com/year/2015/</a>)</li>
+<li>2015 Gokul Venkatachalam: word → “scherenschnitte”. Wikipedia pairs Gokul Venkatachalam with &quot;nunatak&quot;; the official 2015 page credits him with &quot;scherenschnitte&quot;. (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/2015/">https://history.spellingbee.com/year/2015/</a>)</li>
+<li>2019 Saketh Sundar: coords → “39.20638889,-76.94305556”. Clarksville, MD is not in the offline GeoNames city list; coordinates from its Wikipedia article. (<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Clarksville,_Maryland">https://en.wikipedia.org/wiki/Clarksville,_Maryland</a>)</li>
+</ul>
+<h2>Unmatched rows</h2>
+<ul>
+<li>none</li>
+</ul>
+<h2>Geocoding failures</h2>
+<ul>
+<li>1966 Robert A. Wake: hometown “Clear Creek, Texas” not found (left unmapped)</li>
+</ul>
+<h2>Missing fields</h2>
+<ul>
+<li>none</li>
+</ul>
+<h2>Other notes</h2>
+<ul>
+<li>1967: casing differs — Wikipedia “chihuahua”, official decade page “Chihuahua” (kept Wikipedia)</li>
+<li>2021: casing differs — Wikipedia “murraya”, official decade page “Murraya” (kept Wikipedia)</li>
+<li>Word won more than once: “eczema” (1936, 1965)</li>
+<li>1926 Pauline Bell: hometown Clarkson, Kentucky differs from sponsor location Louisville, Kentucky</li>
+<li>1927 Dean Lucas: hometown Congress, Ohio differs from sponsor location Akron, Ohio</li>
+<li>1930 Helen Jensen: hometown Council Bluffs, Iowa differs from sponsor location Des Moines, Iowa</li>
+<li>1932 Dorothy Greenwald: hometown Muscatine, Iowa differs from sponsor location Des Moines, Iowa</li>
+<li>1933 Alma Roach: hometown Twinsburg, Ohio differs from sponsor location Akron, Ohio</li>
+<li>1934 Sarah Wilson: hometown Gray, Maine differs from sponsor location Portland, Maine</li>
+<li>1935 Clara Mohler: hometown Coventry, Ohio differs from sponsor location Akron, Ohio</li>
+<li>1936 Jean Trowbridge: hometown Stuart, Iowa differs from sponsor location Des Moines, Iowa</li>
+<li>1938 Marian Richardson: hometown Elizabeth, Indiana differs from sponsor location Louisville, Kentucky</li>
+<li>1939 Elizabeth Ann Rice: hometown Auburn, Massachusetts differs from sponsor location Worcester, Massachusetts</li>
+<li>1940 Laurel Kuykendall: hometown Cookeville, Tennessee differs from sponsor location Knoxville, Tennessee</li>
+<li>1946 John McKinney: hometown Woodbine, Iowa differs from sponsor location Des Moines, Iowa</li>
+<li>1947 Mattie Lou Pollard: hometown Thomaston, Georgia differs from sponsor location Atlanta, Georgia</li>
+<li>1948 Jean Chappelear: hometown Ravenna, Ohio differs from sponsor location Akron, Ohio</li>
+<li>1950 Diana Reynard: hometown East Cleveland, Ohio differs from sponsor location Cleveland, Ohio</li>
+<li>1950 Colquitt Dean: hometown College Park, Georgia differs from sponsor location Atlanta, Georgia</li>
+<li>1952 Doris Ann Hall: hometown Hudson, North Carolina differs from sponsor location Winston-Salem, North Carolina</li>
+<li>1955 Sandra Sloss: hometown Granite City, Illinois differs from sponsor location St. Louis, Missouri</li>
+<li>1957 Dana Bennett: hometown Byers, Colorado differs from sponsor location Denver, Colorado</li>
+<li>1957 Sandra Owen: hometown Navarre, Ohio differs from sponsor location Canton, Ohio</li>
+<li>1958 Jolitta Schlehuber: hometown McPherson, Kansas differs from sponsor location Topeka, Kansas</li>
+<li>1959 Joel Montgomery: hometown Byers, Colorado differs from sponsor location Denver, Colorado</li>
+<li>1960 Henry Feldman: hometown Oak Ridge, Tennessee differs from sponsor location Knoxville, Tennessee</li>
+<li>1962 Nettie Crawford: hometown Roswell, New Mexico differs from sponsor location El Paso, Texas</li>
+<li>1962 Michael Day: hometown Hardin, Illinois differs from sponsor location St. Louis, Missouri</li>
+<li>1963 Glen Van Slyke III: hometown Oak Ridge, Tennessee differs from sponsor location Knoxville, Tennessee</li>
+<li>1964 William Kerek: hometown Cuyahoga Falls, Ohio differs from sponsor location Akron, Ohio</li>
+<li>1966 Robert A. Wake: hometown Clear Creek, Texas differs from sponsor location Houston, Texas</li>
+<li>1967 Jennifer Reinke: hometown Deshler, Nebraska differs from sponsor location Omaha, Nebraska</li>
+<li>1968 Robert L. Walters: hometown Russell, Kansas differs from sponsor location Topeka, Kansas</li>
+<li>1970 Libby Childress: hometown Mount Airy, North Carolina differs from sponsor location Winston-Salem, North Carolina</li>
+<li>1971 Jonathan Knisely: hometown Mullica Hill, New Jersey differs from sponsor location Philadelphia, Pennsylvania</li>
+<li>1972 Robin Kral: hometown Lamesa, Texas differs from sponsor location Lubbock, Texas</li>
+<li>1974 Julie Ann Junkin: hometown Gordo, Alabama differs from sponsor location Birmingham, Alabama</li>
+<li>1975 Hugh Tosteson García: hometown San Germán, Puerto Rico differs from sponsor location San Juan, Puerto Rico</li>
+<li>1976 Tim Kneale: hometown Nedrow, New York differs from sponsor location Syracuse, New York</li>
+<li>1977 John Paola: hometown Glenshaw, Pennsylvania differs from sponsor location Pittsburgh, Pennsylvania</li>
+<li>1983 Blake Giddens: hometown Alamogordo, New Mexico differs from sponsor location El Paso, Texas</li>
+<li>1984 Daniel Greenblatt: hometown Sterling, Virginia differs from sponsor location Leesburg, Virginia</li>
+<li>1985 Balu Natarajan: hometown Bolingbrook, Illinois differs from sponsor location Chicago, Illinois</li>
+<li>1986 Jon Pennington: hometown Shiremanstown, Pennsylvania differs from sponsor location Harrisburg, Pennsylvania</li>
+<li>1987 Stephanie Petit: hometown Bethel Park, Pennsylvania differs from sponsor location Pittsburgh, Pennsylvania</li>
+<li>1988 Rageshree Ramachandran: hometown Carmichael, California differs from sponsor location Sacramento, California</li>
+<li>1989 Scott Isaacs: hometown Littleton, Colorado differs from sponsor location Denver, Colorado</li>
+<li>1993 Geoff Hooper: hometown Arlington, Tennessee differs from sponsor location Memphis, Tennessee</li>
+<li>1994 Ned G. Andrews: hometown Oliver Springs, Tennessee differs from sponsor location Knoxville, Tennessee</li>
+<li>1995 Justin Tyler Carroll: hometown Wynne, Arkansas differs from sponsor location Memphis, Tennessee</li>
+<li>1997 Rebecca Sealfon: hometown Brooklyn, New York differs from sponsor location New York City, New York</li>
+<li>2000 George Thampy: hometown Maryland Heights, Missouri differs from sponsor location St. Louis, Missouri</li>
+<li>2001 Sean Conley: hometown Shakopee, Minnesota differs from sponsor location Aitkin, Minnesota</li>
+<li>2002 Pratyush Buddiga: hometown Colorado Springs, Colorado differs from sponsor location Denver, Colorado</li>
+<li>2005 Anurag Kashyap: hometown Poway, California differs from sponsor location San Diego, California</li>
+<li>2007 Evan O&#39;Dorney: hometown Danville, California differs from sponsor location Walnut Creek, California</li>
+<li>2010 Anamika Veeramani: hometown North Royalton, Ohio differs from sponsor location Cleveland, Ohio</li>
+<li>2011 Sukanya Roy: hometown South Abington Township, Pennsylvania differs from sponsor location Wilkes-Barre, Pennsylvania</li>
+<li>2013 Arvind Mahankali: hometown Bayside, New York differs from sponsor location New York City, New York</li>
+<li>2014 Sriram J. Hathwar: hometown Painted Post, New York differs from sponsor location Corning, New York</li>
+<li>2015 Gokul Venkatachalam: hometown Chesterfield, Missouri differs from sponsor location St. Louis, Missouri</li>
+<li>2016 Jairam Hathwar: hometown Painted Post, New York differs from sponsor location Corning, New York</li>
+<li>2019 Rohan Raja: hometown Dallas, Texas differs from sponsor location Irving, Texas</li>
+<li>2024 Bruhat Soma: hometown Tampa, Florida differs from sponsor location St. Petersburg, Florida</li>
+<li>2025 Faizan Zaki: hometown Dallas, Texas differs from sponsor location Allen, Texas</li>
+<li>Champions who returned as officials: Barrie Trinkle (1973), Katie Kerwin (1979), Jacques Bailly (1980), Blake Giddens (1983), Balu Natarajan (1985), George Thampy (2000), Sameer Mishra (2008), Kavya Shivashankar (2009)</li>
+</ul>
+<h2>Spot check against official per-year pages</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Champion</th>
+<th>Checked</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2006</td>
+<td>Katharine &quot;Kerry&quot; Close</td>
+<td>age, sponsor, word</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/2006/">source</a>)</td>
+</tr>
+<tr>
+<td>2004</td>
+<td>David Tidmarsh</td>
+<td>age, sponsor, word</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/2004/">source</a>)</td>
+</tr>
+<tr>
+<td>1998</td>
+<td>Jody-Anne Maxwell</td>
+<td>age, sponsor, place, word</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/1998/">source</a>)</td>
+</tr>
+<tr>
+<td>1967</td>
+<td>Jennifer Reinke</td>
+<td>age, sponsor, word</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/1967/">source</a>)</td>
+</tr>
+<tr>
+<td>1984</td>
+<td>Daniel Greenblatt</td>
+<td>age, sponsor, word</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/1984/">source</a>)</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>Jairam Hathwar &amp; Nihar Janga</td>
+<td>age, sponsor, word</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/2016/">source</a>)</td>
+</tr>
+<tr>
+<td>1985</td>
+<td>Balu Natarajan</td>
+<td>spellers, prize, venue, hometown</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/1985/">source</a>)</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>Karthik Nemmani</td>
+<td>spellers, prize, venue, hometown</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/2018/">source</a>)</td>
+</tr>
+<tr>
+<td>2015</td>
+<td>Vanya Shivashankar</td>
+<td>hometown, prize</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://history.spellingbee.com/year/2015/">source</a>)</td>
+</tr>
+<tr>
+<td>all</td>
+<td>all 111 Wikipedia rows</td>
+<td>year, word, winner</td>
+<td>pass (<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/List_of_Scripps_National_Spelling_Bee_champions">source</a>)</td>
+</tr>
+</tbody></table></div>
+<h2>Known limitations</h2>
+<ul>
+<li><strong>Hometowns now come from the official year pages.</strong> The map and region chart use them. In 62 of 111 cases the hometown differs from the sponsor’s city. The 1966 hometown, “Clear Creek, Texas”, is a school-district area rather than a town, so it is left unmapped rather than guessed.</li>
+<li><strong>Year-page extraction.</strong> Field size, prize, venue, pronouncers, judges and hometown were read from each of the 98 year pages with a web-reading tool (data/raw/official_years.tsv). The first pass omitted one 2015 co-champion; a targeted re-read filled it, and the transform now fails loudly if any champion lacks a year-page row.</li>
+<li><strong>Prize special cases.</strong> 1925 was paid “in gold pieces” ($500). 1946 was “$500 in war bonds plus a $150 cash prize”, counted as $650 at face value. Real values use CPI-U annual averages in 2025 dollars; the latest year’s index is an estimate, so it is not used as the base.</li>
+<li><strong>Venue coordinates</strong> (data/raw/venues.tsv) come from Wikipedia, except the National Press Club auditorium (1941–51), placed at the Club’s historical marker about a block away because the building has no published coordinates. “National Museum Auditorium” (1925–40) is read as the museum building now called the National Museum of Natural History.</li>
+<li><strong>Champions as officials</strong> are matched by first and last name between the judges/pronouncers lists and the champions list, and only count service after the person’s winning year. Jacques Bailly’s 1991–2002 years as associate pronouncer count as pronouncer years.</li>
+<li><strong>Letter fingerprint baseline</strong> is the 50,000 most common words in wordfreq, each counted once. Letters used fewer than 10 times in winning words (F, K, Q, V, X, Z) are drawn faded and not called out.</li>
+<li><strong>Sponsor location</strong> (from Wikipedia) is kept in the data but now used only for sponsor-type analysis; every geographic chart uses hometowns.</li>
+<li><strong>Language of origin is incomplete.</strong> 37 of 108 words have an origin, from the offline Etymological Wordnet plus 4 Wiktionary-cited overrides. The rest are left as “Unknown” rather than guessed, so origin appears only in the interactive and is not charted. Unknown: knack, luxuriance, sanitarium, canonical, initials, sacrilegious, chlorophyll, psychiatry, meticulosity, vignette, transept, crustaceology, schappe, catamaran, eudaemonic, esquamulose, sycophant, ratoon, chihuahua, abalone, interlocutory, shalloon, vouchsafe, hydrophyte, narcolepsy, maculature, elucubrate, Purim, luge, odontalgia, staphylococci, elegiacal, spoliator, fibranne, antipyretic, antediluvian, xanthosis, vivisepulture, euonym, chiaroscurist, logorrhea, demarche, succedaneum, prospicience, pococurante, autochthonous, appoggiatura, Ursprache, serrefine, Laodicean, stromuhr, cymotrichous, guetapens, knaidel, stichomythia, feuilleton, scherenschnitte, Feldenkrais, gesellschaft, marocain, auslaut, bougainvillea, aiguillette, pendeloque, palama, cernuous, odylic, murraya, moorhen, psammophile, bromocriptine.</li>
+<li><strong>Word rarity uses modern frequency.</strong> <code>wordfreq</code> reflects 2010s–2020s English text, so an older word may have been more common in its own day. The caption says “in today’s English.”</li>
+<li><strong>Sponsor type is a manual classification</strong> (data/raw/sponsor_types.tsv): newspaper 91, business 2, civic group 4, library/school 5, broadcaster 1, regional bee 2, tourism/sports body 6. Houston Public Media (public radio/TV) is counted as a broadcaster, not a newspaper.</li>
+<li><strong>Ages for 2025 and 2026</strong> come from news coverage because the official history site’s decade pages did not yet list those champions (data/raw/supplemental.tsv).</li>
+<li><strong>Snapshot provenance.</strong> Neither the cloud build environment nor the linked Mac’s sandbox could reach spellingbee.com, so the official snapshots were extracted with a web-reading tool and reconciled field by field. Wikipedia was reachable from the Mac: all 111 snapshot rows matched the live page on 2026-11-06. <code>npm run fetch-data</code> re-downloads both sources and reports any differences, including speller counts and prizes; run it from a normal network connection to confirm.</li>
+</ul>
+</section>
+<footer>Figures on the story page are computed from these sources by the scripts in the project's repository. A data story by Brian Davidson, built with Claude.</footer>
+</main><script>(function(){var a=document.getElementById('back-story');a.href=location.pathname.replace(/sources\/?(index\.html)?$/,'')||'/';})();</script>
+</body></html>
