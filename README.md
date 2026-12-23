@@ -74,3 +74,9 @@ Known gaps and every resolved disagreement are in [data/quality-report.md](data/
 Words are spoken by the browser's built-in speech voices, so quality depends on the device. The game ranks the available voices and picks the most natural English one by default. Edge's "Natural" voices, Chrome's Google voices and Apple's Enhanced or Premium voices sound far better than older system voices. On a Mac, better voices can be downloaded in the system's Spoken Content settings, and they then appear in the game's Voice menu.
 
 For consistent, human-sounding audio on every device, the next step would be pre-generating MP3s at build time with a cloud text-to-speech service. That needs an API key and isn't set up yet.
+
+## License
+
+- **Code** (scripts and site source): [MIT](LICENSE).
+- **Original writing, captions, charts and `data/findings.json`**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse with credit.
+- **Underlying data**: not relicensed. It keeps the terms of its original sources, listed in [`data/SOURCES.md`](data/SOURCES.md). Data derived from Wikipedia stays under CC BY-SA 4.0.
